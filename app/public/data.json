@@ -1,9 +1,34 @@
 {
-  "generatedAt": "2026-11-27T16:24:46.306Z",
-  "checkedLabel": "27 Nov 2026",
+  "generatedAt": "2026-11-28T15:17:09.455Z",
+  "checkedLabel": "28 Nov 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
+    {
+      "id": "news-1us7j9e",
+      "source": "News",
+      "market": "Edinburgh News",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Disabled people could benefit from e-scooters, say cycle hire operators Voi - Edinburgh News”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWmgxN3hpYnpmR2w5cGVTNi1WLUZqRVAxdzZfdU9RUmw3TzJWMVlQRllGT05ObnhpMS15LVdXcG5QTno5RzdONk81UDhrZjV2SEdJanQ1RlR4UDJvTWZfU29Mc2RsYjZFODlfS1NrVXNXdm9nYTFkZDk3WHRjeVFhanljOFczZ2JzRDhYWmVtODByM3o0M0dxSll0SWg0c1QxVExaSFAzblJOVXZac29tWm1WLUg1SWlzWE1Bdk5RQ1NZNjRudjlYMUZwNGlzdHBYYXRSeFNVM0VlUQ?oc=5"
+    },
+    {
+      "id": "news-1uwtkmy",
+      "source": "News",
+      "market": "Zag Daily",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Düsseldorf renews shared micromobility contracts for Lime, Bolt and Voi - Zag Daily”",
+      "themes": [
+        "vs. Lime",
+        "vs. Bolt"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3FOaTZ3cmlUM0NTaFZyb3prRmdaT0V5bVp6RVFGSzI5QTZ0ZUI5T0lqTElmaUdKS0JTRzAyMkUxMjJxYUN6LW9PM3htVnNNLUlGWTc2MUw5SHN6cjd5Uk9TMHVLNDl2bFdXYkNGczBGNi16WUlCcDlCX0NBbnI5b2FuYng5MUphOVF5OVNuc0JBZ1VWNkU1dF9tR1hCZS13WkFXTVJRc3NfQQ?oc=5"
+    },
     {
       "id": "news-jjkn07",
       "source": "News",
@@ -15,6 +40,18 @@
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHZUSkx1X3R5eTlvQmV6RTZRUzlhWkhFZ3lxdzdIRHM0WkxJX1d1SWZaSzA5bm8zTXlqWGU3Z3lhOHVGQlhTWWdGZm1aNHAzUFRRdE1qS2l5WW45bVZIb0hnRmtIYnhsLTVlRFpwQmVIUTRoUW5WNnhtX25WNjFJUzF3RGVwTEM1cG1LcmVUYUlwdmRILTlJ?oc=5"
+    },
+    {
+      "id": "googleplay-d1039da3-b0d0-430a-beb3-55d0e23d88c3",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Horrible app. Parking takes ages to find and also it restricts you going someplace. Stupidest app invented and I hope this evil company suffers.”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=d1039da3-b0d0-430a-beb3-55d0e23d88c3"
     },
     {
       "id": "googleplay-4c16846a-85c0-4c9d-9c77-df3f11d72e5e",
@@ -52,30 +89,6 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=73584132-18a1-405f-b233-4e7bc786418c"
-    },
-    {
-      "id": "news-19ar3zg",
-      "source": "News",
-      "market": "HAZ",
-      "date": "23 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“„Anfangs herrschte wilder Westen“: Voi-Chefin Ina Wicker begrüßt Begrenzung von E-Scootern in Hannover - HAZ”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcGZfLVREU3BUTDJNTG5QRXBHVmgzRUtYOUx1azViVmNma1J3R1R1M002a0NSU2xEdWY1REN5UW9ZQ3pFOWVNWlFlR0t5UnZjMkF2WXdwUW9ibzQ5bGRWZFdTVFBvWkx4cDE1eWxVWVhHM3d2Rmd3QXB3ZDZDTnZLc3ZfaUJGclhiSEE0NkpuYjZnaUduY0FYZkhuYXZ3UUtyN0NKak95Y3dXYW5aazVFbDdKa1VZSkdVWXVDRUl1YUJjMnhFZXlhMjJsSXNOOGlJZVBnUWRFR0pFbkRmcWRwOHd6cDBXeUtDNE1HUGVhLXR6d9IBjgJBVV95cUxOUnAzSDc0ZV9NQ3lERXk3ZUZrX0F3d21vcGZzWjZ0cF9MYnJjempkZjZybjRwWWtKdU1hVW5tX2FUd0FEU2xNQzl6Q2gzMEFKT1lBU3RRQk9yUjE1UE1vYlpMODF3U1lMbkROYWlMd1lIbE9hbTlJTjF4RjRrZHJ1a1R3M0ZXX0g1dDJjc3RZZHNTYzBkNGd5TkFLaGNrRUJLOHJTeHpmR01qUk13QWNISy1heUNHNXhuVzRXUWZ1eGoyYkROa1NSelBzemxzREJmUGhSTC00bk5FWjdqdXdHYmpVYVRLdGw2VTZnbF9ZaVhpdGF6RVZTSXpvMEh5UjVSOGVCLUxDcS01RHV2RWc?oc=5"
-    },
-    {
-      "id": "news-v4y50v",
-      "source": "News",
-      "market": "Foro3D",
-      "date": "23 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Nantes tauscht Bicloo gegen Voi: 2400 E-Bikes und 658 Stationen - Foro3D”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnM4ZGIwa1p1TllJV1dhcE5SdnZyR0FwcGNTUzRFRmdaNEdSanB3eEFCNVY1Y1BRV0F3R3JrUkJWeEJMb2ZnSVhlZlkzNjZJVWhQYUFtLWc4RFhmVmhFb2hmNFhzRHFQcHlOcDVDSkFDNFlTN1lHSEVGclZsRjlJTmRRcS1JQ2I2T3EtTGcyanNwZWVVcjl4VmxEVF9kektjcjNBbWE1aDRwTENiaUE?oc=5"
     },
     {
       "id": "googleplay-b9a23524-1efc-4ee6-8c6c-85a1ab013575",
@@ -163,16 +176,16 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=3065de1d-6e36-4615-bcc5-c9d7e708a1d1"
     },
     {
-      "id": "news-10qdhz3",
+      "id": "news-3iravy",
       "source": "News",
-      "market": "Northamptonshire Telegraph",
+      "market": "BBC",
       "date": "17 Nov 2026",
       "sentiment": "Mixed",
-      "quote": "“3 million rides on Voi e-scooters in North Northants - Northamptonshire Telegraph”",
+      "quote": "“E-scooter operator Voi can double fleet size across Slough borough - BBC”",
       "themes": [
         "General feedback"
       ],
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ05GR3ZaWXRyRkpmQ0NKbHd6WXZHQ1FmbWs3VHNYbGZfNzlhWUFLYW1MaTg0bVNROWhyQUNfWkRQUmo1czBLbVhXLTd2NU8xUURKc1hIeElrYjNtTXg3Y0Q5dk4zTlJ5NW9yeW03MnlRUmV5TnpuR1RTMFNVU0ZmeGdlUjZKMHQ3LXJTQ21uazcxbE8wTkdjWFh3enhoS3ZMbW15Tg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44YXo5TktnQ2RLck9RcG9VSGttYXV6NEZnaGw1UzAxU1QwdjVFLUZQMmQ2ckRiVHBfSHpMQmdKU0dzeVdGS2dXTU1jRVpJQzlDZThGVmVwUmY3UURPR2c?oc=5"
     },
     {
       "id": "googleplay-0090e5eb-e5d1-4e99-9927-9e7f775a082a",
@@ -185,18 +198,6 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=0090e5eb-e5d1-4e99-9927-9e7f775a082a"
-    },
-    {
-      "id": "news-8raxgy",
-      "source": "News",
-      "market": "EalingToday.co.uk",
-      "date": "12 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi Completely Withdraws its e-bikes from Ealing Borough - EalingToday.co.uk”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpNzhJdzYwOFROUnRhcDg5UG4tM05UUFhBdnV1X01xM1N6ZFJZQUo2VHNLNVRtWXJhLU5RdEtza0d1QkRqQlYybkJJMHpobUluZnRlZks3UGljSUVHMnlkclBmZFhmZjl5cXpIWGE5bUI?oc=5"
     },
     {
       "id": "mastodon-mastodon.social-117594421443565373",
@@ -321,18 +322,6 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=6c944dd4-b83d-451a-bf09-5a5d7bd40542"
     },
     {
-      "id": "news-1d66p7f",
-      "source": "News",
-      "market": "EalingToday.co.uk",
-      "date": "4 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi's Refusal to Quit Ealing Angers Competitors - EalingToday.co.uk”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GTWdWczBlUUpoOElMYnBZNzlMRlZYclN6dS1xMjZXdUFWcloyWlZUeUNobmxXM0g4blRndTZqZHkwY0V5bDl5V2JwcG1HVWJvSjBzZF9CM2g2ZjRUc3FCZ2FnellyaVlrcEtDRWZGQmQ?oc=5"
-    },
-    {
       "id": "googleplay-4ad6863a-6963-4c47-a8a6-7402689522e4",
       "source": "Google Play",
       "market": "GB",
@@ -403,31 +392,25 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=29ed9b98-7a46-47ba-ad3a-53b68fb9aa7d"
-    },
-    {
-      "id": "googleplay-34cb2a89-5a0c-44b9-8f9c-bc49c1e12254",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "28 Oct 2026",
-      "sentiment": "Positive",
-      "quote": "“So convenient and quick for short rides around the city when public transport doesn't suit.”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=34cb2a89-5a0c-44b9-8f9c-bc49c1e12254"
     }
   ],
   "sentimentSummary": {
     "negative": 5,
-    "mixed": 22,
-    "positive": 7
+    "mixed": 21,
+    "positive": 6
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 26,
+      "count": 23,
+      "trend": "down",
+      "delta": -3
+    },
+    {
+      "label": "vs. Lime",
+      "count": 2,
       "trend": "up",
-      "delta": 3
+      "delta": 1
     },
     {
       "label": "Slow zones",
@@ -442,19 +425,13 @@
       "delta": 0
     },
     {
+      "label": "vs. Bolt",
+      "count": 1,
+      "trend": "up",
+      "delta": 1
+    },
+    {
       "label": "vs. Dott",
-      "count": 1,
-      "trend": "flat",
-      "delta": 0
-    },
-    {
-      "label": "Street clutter",
-      "count": 1,
-      "trend": "flat",
-      "delta": 0
-    },
-    {
-      "label": "vs. Lime",
       "count": 1,
       "trend": "flat",
       "delta": 0
@@ -479,7 +456,7 @@
     },
     {
       "label": "News",
-      "count": 9
+      "count": 7
     },
     {
       "label": "X",
