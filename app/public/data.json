@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T15:17:09.455Z",
-  "checkedLabel": "28 Nov 2026",
+  "generatedAt": "2026-11-29T15:19:32.238Z",
+  "checkedLabel": "29 Nov 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
@@ -15,6 +15,18 @@
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWmgxN3hpYnpmR2w5cGVTNi1WLUZqRVAxdzZfdU9RUmw3TzJWMVlQRllGT05ObnhpMS15LVdXcG5QTno5RzdONk81UDhrZjV2SEdJanQ1RlR4UDJvTWZfU29Mc2RsYjZFODlfS1NrVXNXdm9nYTFkZDk3WHRjeVFhanljOFczZ2JzRDhYWmVtODByM3o0M0dxSll0SWg0c1QxVExaSFAzblJOVXZac29tWm1WLUg1SWlzWE1Bdk5RQ1NZNjRudjlYMUZwNGlzdHBYYXRSeFNVM0VlUQ?oc=5"
+    },
+    {
+      "id": "googleplay-9adb1d42-6daf-4a34-b56f-cfa70eea46fb",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“It's a useless app — right when you need it, it says it's outside service hours. Does that make any sense?”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=9adb1d42-6daf-4a34-b56f-cfa70eea46fb"
     },
     {
       "id": "news-1uwtkmy",
@@ -176,7 +188,7 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=3065de1d-6e36-4615-bcc5-c9d7e708a1d1"
     },
     {
-      "id": "news-3iravy",
+      "id": "news-129ixfa",
       "source": "News",
       "market": "BBC",
       "date": "17 Nov 2026",
@@ -185,7 +197,19 @@
       "themes": [
         "General feedback"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44YXo5TktnQ2RLck9RcG9VSGttYXV6NEZnaGw1UzAxU1QwdjVFLUZQMmQ2ckRiVHBfSHpMQmdKU0dzeVdGS2dXTU1jRVpJQzlDZThGVmVwUmY3UURPR2c?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HOHFXSDRiMjAwUGFFcFRrV2Z6dUlLMXUxLW5wLVFVbExBZHIwcVAxM0RHTzZMN09LUWNzRVJGTURCNm5NN1d3Szc1SExLbjEtMnRNVWJnWnRoRUk?oc=5"
+    },
+    {
+      "id": "news-10qdhz3",
+      "source": "News",
+      "market": "Northamptonshire Telegraph",
+      "date": "17 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“3 million rides on Voi e-scooters in North Northamptonshire in six years - Northamptonshire Telegraph”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ05GR3ZaWXRyRkpmQ0NKbHd6WXZHQ1FmbWs3VHNYbGZfNzlhWUFLYW1MaTg0bVNROWhyQUNfWkRQUmo1czBLbVhXLTd2NU8xUURKc1hIeElrYjNtTXg3Y0Q5dk4zTlJ5NW9yeW03MnlRUmV5TnpuR1RTMFNVU0ZmeGdlUjZKMHQ3LXJTQ21uazcxbE8wTkdjWFh3enhoS3ZMbW15Tg?oc=5"
     },
     {
       "id": "googleplay-0090e5eb-e5d1-4e99-9927-9e7f775a082a",
@@ -198,6 +222,18 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=0090e5eb-e5d1-4e99-9927-9e7f775a082a"
+    },
+    {
+      "id": "news-8raxgy",
+      "source": "News",
+      "market": "EalingToday.co.uk",
+      "date": "12 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“Voi Completely Withdraws its e-bikes from Ealing Borough - EalingToday.co.uk”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpNzhJdzYwOFROUnRhcDg5UG4tM05UUFhBdnV1X01xM1N6ZFJZQUo2VHNLNVRtWXJhLU5RdEtza0d1QkRqQlYybkJJMHpobUluZnRlZks3UGljSUVHMnlkclBmZFhmZjl5cXpIWGE5bUI?oc=5"
     },
     {
       "id": "mastodon-mastodon.social-117594421443565373",
@@ -223,6 +259,18 @@
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xQWNRd3pRWUpSRHBCckxaLU1mQk1HMGhYOUV5Zi1rSS1ZQlZaeUpjdUFCUzZQd1FucHZocnA1U0J1U2hMdFNob1BHcDBlSWtkUlNsT0NzVE1LeHYxRGxMUks1c3dfUjl2SVgxRm9MUkNyZw?oc=5"
+    },
+    {
+      "id": "news-gzqyqm",
+      "source": "News",
+      "market": "Northampton Chronicle and Echo",
+      "date": "9 Nov 2026",
+      "sentiment": "Negative",
+      "quote": "“Voi e-scooter rider fled after causing crash in Northampton town centre among these 43 cases in court - Northampton Chronicle and Echo”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX3IySUN5MzZKdXc0UHc0NDN6eWVwSURBTk9MQVo3SEEyOFhqZkxYeUduaEhMUUVCV1hHZ1RKaGR4UDB1b3l3Z3dnU0JLdnFpRl90eG9IeDJhVG5CSjJmQjI3LU1qbnlkSUM4Y2dzRzQ5RVZiNl9pODJCVkJtVE01ZHlDV0VsSWQzQTJ6R1hINXIwWXV5WEJkVG1VeWF0ejlZNHNjOTJmWmJWMUZlTXptVTJVbGlnVE1VMHJEQllxYWFjUDlCb3JNeFJCamdwSlA5Y3B3QnhEZEw5d2l1dkhhZk5KcVh4WC1Bc29V?oc=5"
     },
     {
       "id": "googleplay-17ae9365-2e80-4198-819e-bb9da09c6d33",
@@ -322,6 +370,18 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=6c944dd4-b83d-451a-bf09-5a5d7bd40542"
     },
     {
+      "id": "news-1d66p7f",
+      "source": "News",
+      "market": "EalingToday.co.uk",
+      "date": "4 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“Voi's Refusal to Quit Ealing Angers Competitors - EalingToday.co.uk”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GTWdWczBlUUpoOElMYnBZNzlMRlZYclN6dS1xMjZXdUFWcloyWlZUeUNobmxXM0g4blRndTZqZHkwY0V5bDl5V2JwcG1HVWJvSjBzZF9CM2g2ZjRUc3FCZ2FnellyaVlrcEtDRWZGQmQ?oc=5"
+    },
+    {
       "id": "googleplay-4ad6863a-6963-4c47-a8a6-7402689522e4",
       "source": "Google Play",
       "market": "GB",
@@ -368,49 +428,25 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=284af156-b9a7-4869-a946-84a8fa17a37e"
-    },
-    {
-      "id": "news-1koy3d8",
-      "source": "News",
-      "market": "HurBra.se",
-      "date": "30 Oct 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi elcyklar i Malmö 2026 – pris och jämförelse - HurBra.se”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14a2QtQ2YxTnJ2eXRiamVPaV94eWVhT2FJLU55R3plaUE0SWpHa3BQNG81Uk9MQkFHLU5JMVFFSEdFeXYwQTF2UkJfMTBxQ0cwRllWSg?oc=5"
-    },
-    {
-      "id": "googleplay-29ed9b98-7a46-47ba-ad3a-53b68fb9aa7d",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "30 Oct 2026",
-      "sentiment": "Mixed",
-      "quote": "“Its a 50/50 service, student discount photo upload doesn't work at all so it's generally impossible to apply for it.”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=29ed9b98-7a46-47ba-ad3a-53b68fb9aa7d"
     }
   ],
   "sentimentSummary": {
-    "negative": 5,
-    "mixed": 21,
+    "negative": 6,
+    "mixed": 23,
     "positive": 6
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 23,
-      "trend": "down",
-      "delta": -3
+      "count": 26,
+      "trend": "up",
+      "delta": 3
     },
     {
       "label": "vs. Lime",
       "count": 2,
-      "trend": "up",
-      "delta": 1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "Slow zones",
@@ -427,8 +463,8 @@
     {
       "label": "vs. Bolt",
       "count": 1,
-      "trend": "up",
-      "delta": 1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "vs. Dott",
@@ -456,7 +492,7 @@
     },
     {
       "label": "News",
-      "count": 7
+      "count": 10
     },
     {
       "label": "X",
