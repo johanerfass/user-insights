@@ -1,21 +1,9 @@
 {
-  "generatedAt": "2026-11-29T15:19:32.238Z",
-  "checkedLabel": "29 Nov 2026",
+  "generatedAt": "2026-11-30T18:48:14.733Z",
+  "checkedLabel": "30 Nov 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
-    {
-      "id": "news-1us7j9e",
-      "source": "News",
-      "market": "Edinburgh News",
-      "date": "Recent",
-      "sentiment": "Mixed",
-      "quote": "“Disabled people could benefit from e-scooters, say cycle hire operators Voi - Edinburgh News”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWmgxN3hpYnpmR2w5cGVTNi1WLUZqRVAxdzZfdU9RUmw3TzJWMVlQRllGT05ObnhpMS15LVdXcG5QTno5RzdONk81UDhrZjV2SEdJanQ1RlR4UDJvTWZfU29Mc2RsYjZFODlfS1NrVXNXdm9nYTFkZDk3WHRjeVFhanljOFczZ2JzRDhYWmVtODByM3o0M0dxSll0SWg0c1QxVExaSFAzblJOVXZac29tWm1WLUg1SWlzWE1Bdk5RQ1NZNjRudjlYMUZwNGlzdHBYYXRSeFNVM0VlUQ?oc=5"
-    },
     {
       "id": "googleplay-9adb1d42-6daf-4a34-b56f-cfa70eea46fb",
       "source": "Google Play",
@@ -32,7 +20,7 @@
       "id": "news-1uwtkmy",
       "source": "News",
       "market": "Zag Daily",
-      "date": "Recent",
+      "date": "27 Nov 2026",
       "sentiment": "Mixed",
       "quote": "“Düsseldorf renews shared micromobility contracts for Lime, Bolt and Voi - Zag Daily”",
       "themes": [
@@ -45,7 +33,7 @@
       "id": "news-jjkn07",
       "source": "News",
       "market": "Oxford Mail",
-      "date": "Recent",
+      "date": "27 Nov 2026",
       "sentiment": "Mixed",
       "quote": "“Voi e-scooters and e-bikes set for expansion across Oxfordshire - Oxford Mail”",
       "themes": [
@@ -57,7 +45,7 @@
       "id": "googleplay-d1039da3-b0d0-430a-beb3-55d0e23d88c3",
       "source": "Google Play",
       "market": "GB",
-      "date": "Recent",
+      "date": "27 Nov 2026",
       "sentiment": "Mixed",
       "quote": "“Horrible app. Parking takes ages to find and also it restricts you going someplace. Stupidest app invented and I hope this evil company suffers.”",
       "themes": [
@@ -140,6 +128,18 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=540de622-518d-492c-ad1a-c72984ce768e"
     },
     {
+      "id": "news-52r5pz",
+      "source": "News",
+      "market": "TransportXtra",
+      "date": "18 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“Voi agrees to withdraw e-bikes from Ealing - TransportXtra”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeXoxMXduM08zQTNYaWlkLWhqUW9Ia2dabXZKV0hoVUxMdTQ0Mmd0ZExwemVBM3N4Si1LaVA3R1haNDI2WGdEYWs1SkJTb3JUUWViam9TV3dWOHhGU1BSbmJHWFVVS1hTbS1VSm9TWkhyQjVSOEFQdTZqaUliajJ5QWxEbHFIWjNXYjY5Y3F6VHlOLU54T0ZWNy1GQ0I5dnBUYlAxYjQ5VFJnb19PWXpmaUwzM3ZLR0NiYXc?oc=5"
+    },
+    {
       "id": "googleplay-89baa21f-c574-4ec1-8a46-d8371f0b9c75",
       "source": "Google Play",
       "market": "GB",
@@ -188,6 +188,18 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=3065de1d-6e36-4615-bcc5-c9d7e708a1d1"
     },
     {
+      "id": "news-so4kqd",
+      "source": "News",
+      "market": "Hackney Council News",
+      "date": "17 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“Hackney launches free e-bike training with incentives for delivery riders and Lime and Voi users - Hackney Council News”",
+      "themes": [
+        "vs. Lime"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxdnhsT2lwUVBlR3k4c3NtaTZFYVUtZ0JtQ1JEVWtUUENMYXZIMnNNTml0cG81aS1oNG40bW9xajZqeVRXcUhrZ3NBeDNSX0pZZmQ2Ulk4ZjZUOEZscnJmUXRPTl9XT2ZJb2tzNlUyY29Kc0hzV2xjaU93?oc=5"
+    },
+    {
       "id": "news-129ixfa",
       "source": "News",
       "market": "BBC",
@@ -212,6 +224,18 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ05GR3ZaWXRyRkpmQ0NKbHd6WXZHQ1FmbWs3VHNYbGZfNzlhWUFLYW1MaTg0bVNROWhyQUNfWkRQUmo1czBLbVhXLTd2NU8xUURKc1hIeElrYjNtTXg3Y0Q5dk4zTlJ5NW9yeW03MnlRUmV5TnpuR1RTMFNVU0ZmeGdlUjZKMHQ3LXJTQ21uazcxbE8wTkdjWFh3enhoS3ZMbW15Tg?oc=5"
     },
     {
+      "id": "news-1ms8poa",
+      "source": "News",
+      "market": "The Herald",
+      "date": "16 Nov 2026",
+      "sentiment": "Negative",
+      "quote": "“Glasgow Voi to cut prices for higher-volume bundles after complaints over rises - The Herald”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3NDQzNkYWcwaVpsYktuY3FBWHFrMElVVkF2OGd4RXJoR25oSGhrTUs2Q25oSjhRR3FJODNfYTRDMHdScjdJOW1DS3BzT3QwaS02eG81VTliVVBNdXEtSkVsT01ZY0IyZlBnTzI3T25EM0JuYmIzU2cxbi1meVZVaDVUWk04c19UZmYwS1V2TmFqbzFGMFBF?oc=5"
+    },
+    {
       "id": "googleplay-0090e5eb-e5d1-4e99-9927-9e7f775a082a",
       "source": "Google Play",
       "market": "GB",
@@ -234,6 +258,18 @@
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpNzhJdzYwOFROUnRhcDg5UG4tM05UUFhBdnV1X01xM1N6ZFJZQUo2VHNLNVRtWXJhLU5RdEtza0d1QkRqQlYybkJJMHpobUluZnRlZks3UGljSUVHMnlkclBmZFhmZjl5cXpIWGE5bUI?oc=5"
+    },
+    {
+      "id": "news-1gkbm4a",
+      "source": "News",
+      "market": "City AM",
+      "date": "11 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“Voi forced out of Ealing after threat to revoke UK-wide accreditation - City AM”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNXFSdS15R29Yd0kwbmlBX05zQXNqSXl3SzZSel8zUk9iVEk4TlozbTVlQ1RZNmZZZzNLMlFIMEtPY3JsNEIteXg5TERmUzBReTBteHhLbzMzQ3AtckxFUWZPeGlWcHk2X0hodDlqMDFRTUNQcERlVGFtRVBDdWdGelV0RVYyQU40cDBIckx2MFByWVZBTHZHZA?oc=5"
     },
     {
       "id": "mastodon-mastodon.social-117594421443565373",
@@ -310,6 +346,18 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=c3439384-3e2e-4377-8e90-b150920f6c14"
     },
     {
+      "id": "news-1xwqlbw",
+      "source": "News",
+      "market": "Road.cc",
+      "date": "6 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“City of London councillor who rejected Voi reveals Lime role... and faces calls to quit; Plus Litespeed and Aurum go electric with new super-lightweight road e-bikes + more | electric bike reviews, buying advice and news - ebiketips - Road.cc”",
+      "themes": [
+        "vs. Lime"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQc1l2a3A4UDdXN0Y3RTVqUW1Gd1BoQVJ1ODNSUjFfRkN2WFhSZGJGUjlVeWFfaFBaZmVtTS1XcFhCOFotZ2NLa0xvQWRRMFVaSUNVR3ljMTJHVDVBdm5FN3pUM0NxNTdKMW1LNWRybEhoaWEzaWFVckl2ZENJWFRMNTVkN3lHNFl3YjYxMk1qZzlETTVzcERYYnl6OHlMcnZEWjhTQ0FvYnVEME5fTHRLb05wQkQ5WmNyMTRvaTdHcU01WkVKRXE1ZVB1dTNDZ3ZDcFpSd3Y0WUx5TkxoWDlyZURmUmxlODVwYnZ1WHdaQjduM3h3WHFsUlNrLW9yN3NUQ280c2JzQUZYbk9fRGxEVTF3b2J5QWFkS2pvbWFFb0pUTkNJUnlN?oc=5"
+    },
+    {
       "id": "googleplay-1cb2d941-b6bd-48af-bf85-859ad0f0151b",
       "source": "Google Play",
       "market": "GB",
@@ -370,6 +418,18 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=6c944dd4-b83d-451a-bf09-5a5d7bd40542"
     },
     {
+      "id": "news-1gpr14g",
+      "source": "News",
+      "market": "The Glasgow Bell",
+      "date": "4 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“Did Glasgow fall for Voi too quickly? - The Glasgow Bell”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZTExITEZENGtnQkFYaS1feVJIOE1yVlRrTlk0WXVybVNpS0xxbzFfMWZnM3p4RE5FWWdTMmlScGZwX01FU0xSSkVlc0tnTnIyQWFlbW1SSDFBYXR4aGt4WFVEaDg3Zzcy?oc=5"
+    },
+    {
       "id": "news-1d66p7f",
       "source": "News",
       "market": "EalingToday.co.uk",
@@ -404,49 +464,25 @@
         "Safety"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=9206d433-437f-42e8-8dc7-ddd6294bca49"
-    },
-    {
-      "id": "googleplay-a59054fd-3cbe-40db-a01e-8a5eca51ad72",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "31 Oct 2026",
-      "sentiment": "Positive",
-      "quote": "“very easy to download app and use. nice ride, if a little harsh on the suspension.”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=a59054fd-3cbe-40db-a01e-8a5eca51ad72"
-    },
-    {
-      "id": "googleplay-284af156-b9a7-4869-a946-84a8fa17a37e",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "31 Oct 2026",
-      "sentiment": "Mixed",
-      "quote": "“Every other weekend the whole city centre is \"no ride/no parking”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=284af156-b9a7-4869-a946-84a8fa17a37e"
     }
   ],
   "sentimentSummary": {
-    "negative": 6,
-    "mixed": 23,
-    "positive": 6
+    "negative": 7,
+    "mixed": 26,
+    "positive": 5
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 26,
+      "count": 27,
       "trend": "up",
-      "delta": 3
+      "delta": 1
     },
     {
       "label": "vs. Lime",
-      "count": 2,
-      "trend": "flat",
-      "delta": 0
+      "count": 4,
+      "trend": "up",
+      "delta": 2
     },
     {
       "label": "Slow zones",
@@ -484,7 +520,7 @@
     },
     {
       "label": "Google Play",
-      "count": 21
+      "count": 19
     },
     {
       "label": "Reddit",
@@ -492,7 +528,7 @@
     },
     {
       "label": "News",
-      "count": 10
+      "count": 15
     },
     {
       "label": "X",
