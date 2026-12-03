@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T01:46:34.504Z",
-  "checkedLabel": "2 Dec 2026",
+  "generatedAt": "2026-12-03T06:42:38.326Z",
+  "checkedLabel": "3 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
@@ -64,18 +64,6 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=d1039da3-b0d0-430a-beb3-55d0e23d88c3"
-    },
-    {
-      "id": "googleplay-4c16846a-85c0-4c9d-9c77-df3f11d72e5e",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "24 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“best aap for cycle rides in Copenhagen”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=4c16846a-85c0-4c9d-9c77-df3f11d72e5e"
     },
     {
       "id": "news-1wsault",
@@ -152,18 +140,6 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=540de622-518d-492c-ad1a-c72984ce768e"
     },
     {
-      "id": "news-52r5pz",
-      "source": "News",
-      "market": "TransportXtra",
-      "date": "18 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi agrees to withdraw e-bikes from Ealing - TransportXtra”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeXoxMXduM08zQTNYaWlkLWhqUW9Ia2dabXZKV0hoVUxMdTQ0Mmd0ZExwemVBM3N4Si1LaVA3R1haNDI2WGdEYWs1SkJTb3JUUWViam9TV3dWOHhGU1BSbmJHWFVVS1hTbS1VSm9TWkhyQjVSOEFQdTZqaUliajJ5QWxEbHFIWjNXYjY5Y3F6VHlOLU54T0ZWNy1GQ0I5dnBUYlAxYjQ5VFJnb19PWXpmaUwzM3ZLR0NiYXc?oc=5"
-    },
-    {
       "id": "googleplay-89baa21f-c574-4ec1-8a46-d8371f0b9c75",
       "source": "Google Play",
       "market": "GB",
@@ -212,19 +188,7 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=3065de1d-6e36-4615-bcc5-c9d7e708a1d1"
     },
     {
-      "id": "news-so4kqd",
-      "source": "News",
-      "market": "Hackney Council News",
-      "date": "17 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Hackney launches free e-bike training with incentives for delivery riders and Lime and Voi users - Hackney Council News”",
-      "themes": [
-        "vs. Lime"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxdnhsT2lwUVBlR3k4c3NtaTZFYVUtZ0JtQ1JEVWtUUENMYXZIMnNNTml0cG81aS1oNG40bW9xajZqeVRXcUhrZ3NBeDNSX0pZZmQ2Ulk4ZjZUOEZscnJmUXRPTl9XT2ZJb2tzNlUyY29Kc0hzV2xjaU93?oc=5"
-    },
-    {
-      "id": "news-129ixfa",
+      "id": "news-3iravy",
       "source": "News",
       "market": "BBC",
       "date": "17 Nov 2026",
@@ -233,7 +197,7 @@
       "themes": [
         "General feedback"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HOHFXSDRiMjAwUGFFcFRrV2Z6dUlLMXUxLW5wLVFVbExBZHIwcVAxM0RHTzZMN09LUWNzRVJGTURCNm5NN1d3Szc1SExLbjEtMnRNVWJnWnRoRUk?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44YXo5TktnQ2RLck9RcG9VSGttYXV6NEZnaGw1UzAxU1QwdjVFLUZQMmQ2ckRiVHBfSHpMQmdKU0dzeVdGS2dXTU1jRVpJQzlDZThGVmVwUmY3UURPR2c?oc=5"
     },
     {
       "id": "news-10qdhz3",
@@ -248,16 +212,16 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ05GR3ZaWXRyRkpmQ0NKbHd6WXZHQ1FmbWs3VHNYbGZfNzlhWUFLYW1MaTg0bVNROWhyQUNfWkRQUmo1czBLbVhXLTd2NU8xUURKc1hIeElrYjNtTXg3Y0Q5dk4zTlJ5NW9yeW03MnlRUmV5TnpuR1RTMFNVU0ZmeGdlUjZKMHQ3LXJTQ21uazcxbE8wTkdjWFh3enhoS3ZMbW15Tg?oc=5"
     },
     {
-      "id": "news-1ms8poa",
+      "id": "news-8raxgy",
       "source": "News",
-      "market": "The Herald",
-      "date": "16 Nov 2026",
-      "sentiment": "Negative",
-      "quote": "“Glasgow Voi to cut prices for higher-volume bundles after complaints over rises - The Herald”",
+      "market": "EalingToday.co.uk",
+      "date": "13 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“Voi Completely Withdraws its e-bikes from Ealing Borough - EalingToday.co.uk”",
       "themes": [
         "General feedback"
       ],
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3NDQzNkYWcwaVpsYktuY3FBWHFrMElVVkF2OGd4RXJoR25oSGhrTUs2Q25oSjhRR3FJODNfYTRDMHdScjdJOW1DS3BzT3QwaS02eG81VTliVVBNdXEtSkVsT01ZY0IyZlBnTzI3T25EM0JuYmIzU2cxbi1meVZVaDVUWk04c19UZmYwS1V2TmFqbzFGMFBF?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpNzhJdzYwOFROUnRhcDg5UG4tM05UUFhBdnV1X01xM1N6ZFJZQUo2VHNLNVRtWXJhLU5RdEtza0d1QkRqQlYybkJJMHpobUluZnRlZks3UGljSUVHMnlkclBmZFhmZjl5cXpIWGE5bUI?oc=5"
     },
     {
       "id": "googleplay-0090e5eb-e5d1-4e99-9927-9e7f775a082a",
@@ -270,30 +234,6 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=0090e5eb-e5d1-4e99-9927-9e7f775a082a"
-    },
-    {
-      "id": "news-8raxgy",
-      "source": "News",
-      "market": "EalingToday.co.uk",
-      "date": "12 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi Completely Withdraws its e-bikes from Ealing Borough - EalingToday.co.uk”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpNzhJdzYwOFROUnRhcDg5UG4tM05UUFhBdnV1X01xM1N6ZFJZQUo2VHNLNVRtWXJhLU5RdEtza0d1QkRqQlYybkJJMHpobUluZnRlZks3UGljSUVHMnlkclBmZFhmZjl5cXpIWGE5bUI?oc=5"
-    },
-    {
-      "id": "news-1gkbm4a",
-      "source": "News",
-      "market": "City AM",
-      "date": "11 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi forced out of Ealing after threat to revoke UK-wide accreditation - City AM”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNXFSdS15R29Yd0kwbmlBX05zQXNqSXl3SzZSel8zUk9iVEk4TlozbTVlQ1RZNmZZZzNLMlFIMEtPY3JsNEIteXg5TERmUzBReTBteHhLbzMzQ3AtckxFUWZPeGlWcHk2X0hodDlqMDFRTUNQcERlVGFtRVBDdWdGelV0RVYyQU40cDBIckx2MFByWVZBTHZHZA?oc=5"
     },
     {
       "id": "mastodon-mastodon.social-117594421443565373",
@@ -370,18 +310,6 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=c3439384-3e2e-4377-8e90-b150920f6c14"
     },
     {
-      "id": "news-1xwqlbw",
-      "source": "News",
-      "market": "Road.cc",
-      "date": "6 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“City of London councillor who rejected Voi reveals Lime role... and faces calls to quit; Plus Litespeed and Aurum go electric with new super-lightweight road e-bikes + more | electric bike reviews, buying advice and news - ebiketips - Road.cc”",
-      "themes": [
-        "vs. Lime"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQc1l2a3A4UDdXN0Y3RTVqUW1Gd1BoQVJ1ODNSUjFfRkN2WFhSZGJGUjlVeWFfaFBaZmVtTS1XcFhCOFotZ2NLa0xvQWRRMFVaSUNVR3ljMTJHVDVBdm5FN3pUM0NxNTdKMW1LNWRybEhoaWEzaWFVckl2ZENJWFRMNTVkN3lHNFl3YjYxMk1qZzlETTVzcERYYnl6OHlMcnZEWjhTQ0FvYnVEME5fTHRLb05wQkQ5WmNyMTRvaTdHcU01WkVKRXE1ZVB1dTNDZ3ZDcFpSd3Y0WUx5TkxoWDlyZURmUmxlODVwYnZ1WHdaQjduM3h3WHFsUlNrLW9yN3NUQ280c2JzQUZYbk9fRGxEVTF3b2J5QWFkS2pvbWFFb0pUTkNJUnlN?oc=5"
-    },
-    {
       "id": "googleplay-1cb2d941-b6bd-48af-bf85-859ad0f0151b",
       "source": "Google Play",
       "market": "GB",
@@ -440,49 +368,25 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=6c944dd4-b83d-451a-bf09-5a5d7bd40542"
-    },
-    {
-      "id": "news-1gpr14g",
-      "source": "News",
-      "market": "The Glasgow Bell",
-      "date": "4 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Did Glasgow fall for Voi too quickly? - The Glasgow Bell”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZTExITEZENGtnQkFYaS1feVJIOE1yVlRrTlk0WXVybVNpS0xxbzFfMWZnM3p4RE5FWWdTMmlScGZwX01FU0xSSkVlc0tnTnIyQWFlbW1SSDFBYXR4aGt4WFVEaDg3Zzcy?oc=5"
-    },
-    {
-      "id": "news-1d66p7f",
-      "source": "News",
-      "market": "EalingToday.co.uk",
-      "date": "4 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi's Refusal to Quit Ealing Angers Competitors - EalingToday.co.uk”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GTWdWczBlUUpoOElMYnBZNzlMRlZYclN6dS1xMjZXdUFWcloyWlZUeUNobmxXM0g4blRndTZqZHkwY0V5bDl5V2JwcG1HVWJvSjBzZF9CM2g2ZjRUc3FCZ2FnellyaVlrcEtDRWZGQmQ?oc=5"
     }
   ],
   "sentimentSummary": {
-    "negative": 5,
-    "mixed": 28,
+    "negative": 4,
+    "mixed": 21,
     "positive": 5
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 29,
-      "trend": "up",
-      "delta": 2
+      "count": 23,
+      "trend": "down",
+      "delta": -6
     },
     {
       "label": "vs. Lime",
-      "count": 4,
-      "trend": "flat",
-      "delta": 0
+      "count": 2,
+      "trend": "down",
+      "delta": -2
     },
     {
       "label": "Slow zones",
@@ -505,8 +409,8 @@
     {
       "label": "Parking data",
       "count": 1,
-      "trend": "down",
-      "delta": -1
+      "trend": "flat",
+      "delta": 0
     }
   ],
   "sources": [
@@ -520,7 +424,7 @@
     },
     {
       "label": "Google Play",
-      "count": 17
+      "count": 16
     },
     {
       "label": "Reddit",
@@ -528,7 +432,7 @@
     },
     {
       "label": "News",
-      "count": 17
+      "count": 10
     },
     {
       "label": "X",
