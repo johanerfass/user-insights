@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-03T06:42:38.326Z",
-  "checkedLabel": "3 Dec 2026",
+  "generatedAt": "2026-12-04T14:33:08.206Z",
+  "checkedLabel": "4 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
     {
-      "id": "news-1us7j9e",
-      "source": "News",
-      "market": "Edinburgh News",
-      "date": "28 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Disabled people could benefit from e-scooters, say cycle hire operators Voi - Edinburgh News”",
+      "id": "googleplay-0a0ef120-a44b-4fb9-ac53-3c93959d46c1",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "Recent",
+      "sentiment": "Negative",
+      "quote": "“terrible app no parking in half of London lime is far better”",
       "themes": [
-        "General feedback"
+        "vs. Lime"
       ],
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWmgxN3hpYnpmR2w5cGVTNi1WLUZqRVAxdzZfdU9RUmw3TzJWMVlQRllGT05ObnhpMS15LVdXcG5QTno5RzdONk81UDhrZjV2SEdJanQ1RlR4UDJvTWZfU29Mc2RsYjZFODlfS1NrVXNXdm9nYTFkZDk3WHRjeVFhanljOFczZ2JzRDhYWmVtODByM3o0M0dxSll0SWg0c1QxVExaSFAzblJOVXZac29tWm1WLUg1SWlzWE1Bdk5RQ1NZNjRudjlYMUZwNGlzdHBYYXRSeFNVM0VlUQ?oc=5"
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=0a0ef120-a44b-4fb9-ac53-3c93959d46c1"
     },
     {
       "id": "googleplay-9adb1d42-6daf-4a34-b56f-cfa70eea46fb",
@@ -40,6 +40,18 @@
         "vs. Bolt"
       ],
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3FOaTZ3cmlUM0NTaFZyb3prRmdaT0V5bVp6RVFGSzI5QTZ0ZUI5T0lqTElmaUdKS0JTRzAyMkUxMjJxYUN6LW9PM3htVnNNLUlGWTc2MUw5SHN6cjd5Uk9TMHVLNDl2bFdXYkNGczBGNi16WUlCcDlCX0NBbnI5b2FuYng5MUphOVF5OVNuc0JBZ1VWNkU1dF9tR1hCZS13WkFXTVJRc3NfQQ?oc=5"
+    },
+    {
+      "id": "news-1s8x2cw",
+      "source": "News",
+      "market": "Witney Gazette",
+      "date": "27 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“Voi e-scooters and e-bikes set for expansion across Oxfordshire - Witney Gazette”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa3VxaUctSkJpLW9wVnhkRWZoMndSR0xWakRvSmVwY1NMcEZhQmNwdFRWUFpPeUlpaEtLTlAySU5NaUhrb3BSZVlBQklDazRwWnZiNHpWYmVNY3p0SW1MZVVnSDVYOHprTjNPQ0lrTVZsdnc0YllHekd4VEJMYk1uaU5QVXFkbmI0dF9DNVBaZTd5OHB2M2JQVlRjbw?oc=5"
     },
     {
       "id": "news-jjkn07",
@@ -140,6 +152,18 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=540de622-518d-492c-ad1a-c72984ce768e"
     },
     {
+      "id": "news-52r5pz",
+      "source": "News",
+      "market": "TransportXtra",
+      "date": "18 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“Voi agrees to withdraw e-bikes from Ealing - TransportXtra”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeXoxMXduM08zQTNYaWlkLWhqUW9Ia2dabXZKV0hoVUxMdTQ0Mmd0ZExwemVBM3N4Si1LaVA3R1haNDI2WGdEYWs1SkJTb3JUUWViam9TV3dWOHhGU1BSbmJHWFVVS1hTbS1VSm9TWkhyQjVSOEFQdTZqaUliajJ5QWxEbHFIWjNXYjY5Y3F6VHlOLU54T0ZWNy1GQ0I5dnBUYlAxYjQ5VFJnb19PWXpmaUwzM3ZLR0NiYXc?oc=5"
+    },
+    {
       "id": "googleplay-89baa21f-c574-4ec1-8a46-d8371f0b9c75",
       "source": "Google Play",
       "market": "GB",
@@ -188,7 +212,19 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=3065de1d-6e36-4615-bcc5-c9d7e708a1d1"
     },
     {
-      "id": "news-3iravy",
+      "id": "news-so4kqd",
+      "source": "News",
+      "market": "Hackney Council News",
+      "date": "17 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“Hackney launches free e-bike training with incentives for delivery riders and Lime and Voi users - Hackney Council News”",
+      "themes": [
+        "vs. Lime"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxdnhsT2lwUVBlR3k4c3NtaTZFYVUtZ0JtQ1JEVWtUUENMYXZIMnNNTml0cG81aS1oNG40bW9xajZqeVRXcUhrZ3NBeDNSX0pZZmQ2Ulk4ZjZUOEZscnJmUXRPTl9XT2ZJb2tzNlUyY29Kc0hzV2xjaU93?oc=5"
+    },
+    {
+      "id": "news-129ixfa",
       "source": "News",
       "market": "BBC",
       "date": "17 Nov 2026",
@@ -197,19 +233,19 @@
       "themes": [
         "General feedback"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44YXo5TktnQ2RLck9RcG9VSGttYXV6NEZnaGw1UzAxU1QwdjVFLUZQMmQ2ckRiVHBfSHpMQmdKU0dzeVdGS2dXTU1jRVpJQzlDZThGVmVwUmY3UURPR2c?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HOHFXSDRiMjAwUGFFcFRrV2Z6dUlLMXUxLW5wLVFVbExBZHIwcVAxM0RHTzZMN09LUWNzRVJGTURCNm5NN1d3Szc1SExLbjEtMnRNVWJnWnRoRUk?oc=5"
     },
     {
-      "id": "news-10qdhz3",
+      "id": "news-1ms8poa",
       "source": "News",
-      "market": "Northamptonshire Telegraph",
-      "date": "17 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“3 million rides on Voi e-scooters in North Northamptonshire in six years - Northamptonshire Telegraph”",
+      "market": "The Herald",
+      "date": "16 Nov 2026",
+      "sentiment": "Negative",
+      "quote": "“Glasgow Voi to cut prices for higher-volume bundles after complaints over rises - The Herald”",
       "themes": [
         "General feedback"
       ],
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ05GR3ZaWXRyRkpmQ0NKbHd6WXZHQ1FmbWs3VHNYbGZfNzlhWUFLYW1MaTg0bVNROWhyQUNfWkRQUmo1czBLbVhXLTd2NU8xUURKc1hIeElrYjNtTXg3Y0Q5dk4zTlJ5NW9yeW03MnlRUmV5TnpuR1RTMFNVU0ZmeGdlUjZKMHQ3LXJTQ21uazcxbE8wTkdjWFh3enhoS3ZMbW15Tg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3NDQzNkYWcwaVpsYktuY3FBWHFrMElVVkF2OGd4RXJoR25oSGhrTUs2Q25oSjhRR3FJODNfYTRDMHdScjdJOW1DS3BzT3QwaS02eG81VTliVVBNdXEtSkVsT01ZY0IyZlBnTzI3T25EM0JuYmIzU2cxbi1meVZVaDVUWk04c19UZmYwS1V2TmFqbzFGMFBF?oc=5"
     },
     {
       "id": "news-8raxgy",
@@ -236,6 +272,18 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=0090e5eb-e5d1-4e99-9927-9e7f775a082a"
     },
     {
+      "id": "news-1gkbm4a",
+      "source": "News",
+      "market": "City AM",
+      "date": "11 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“Voi forced out of Ealing after threat to revoke UK-wide accreditation - City AM”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNXFSdS15R29Yd0kwbmlBX05zQXNqSXl3SzZSel8zUk9iVEk4TlozbTVlQ1RZNmZZZzNLMlFIMEtPY3JsNEIteXg5TERmUzBReTBteHhLbzMzQ3AtckxFUWZPeGlWcHk2X0hodDlqMDFRTUNQcERlVGFtRVBDdWdGelV0RVYyQU40cDBIckx2MFByWVZBTHZHZA?oc=5"
+    },
+    {
       "id": "mastodon-mastodon.social-117594421443565373",
       "source": "Mastodon",
       "market": "@blackfordsaferoutes.co.uk@bsky.brid.gy",
@@ -259,18 +307,6 @@
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xQWNRd3pRWUpSRHBCckxaLU1mQk1HMGhYOUV5Zi1rSS1ZQlZaeUpjdUFCUzZQd1FucHZocnA1U0J1U2hMdFNob1BHcDBlSWtkUlNsT0NzVE1LeHYxRGxMUks1c3dfUjl2SVgxRm9MUkNyZw?oc=5"
-    },
-    {
-      "id": "news-gzqyqm",
-      "source": "News",
-      "market": "Northampton Chronicle and Echo",
-      "date": "9 Nov 2026",
-      "sentiment": "Negative",
-      "quote": "“Voi e-scooter rider fled after causing crash in Northampton town centre among these 43 cases in court - Northampton Chronicle and Echo”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX3IySUN5MzZKdXc0UHc0NDN6eWVwSURBTk9MQVo3SEEyOFhqZkxYeUduaEhMUUVCV1hHZ1RKaGR4UDB1b3l3Z3dnU0JLdnFpRl90eG9IeDJhVG5CSjJmQjI3LU1qbnlkSUM4Y2dzRzQ5RVZiNl9pODJCVkJtVE01ZHlDV0VsSWQzQTJ6R1hINXIwWXV5WEJkVG1VeWF0ejlZNHNjOTJmWmJWMUZlTXptVTJVbGlnVE1VMHJEQllxYWFjUDlCb3JNeFJCamdwSlA5Y3B3QnhEZEw5d2l1dkhhZk5KcVh4WC1Bc29V?oc=5"
     },
     {
       "id": "googleplay-17ae9365-2e80-4198-819e-bb9da09c6d33",
@@ -308,6 +344,18 @@
         "First ride"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=c3439384-3e2e-4377-8e90-b150920f6c14"
+    },
+    {
+      "id": "news-1xwqlbw",
+      "source": "News",
+      "market": "Road.cc",
+      "date": "6 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“City of London councillor who rejected Voi reveals Lime role... and faces calls to quit; Plus Litespeed and Aurum go electric with new super-lightweight road e-bikes + more | electric bike reviews, buying advice and news - ebiketips - Road.cc”",
+      "themes": [
+        "vs. Lime"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQc1l2a3A4UDdXN0Y3RTVqUW1Gd1BoQVJ1ODNSUjFfRkN2WFhSZGJGUjlVeWFfaFBaZmVtTS1XcFhCOFotZ2NLa0xvQWRRMFVaSUNVR3ljMTJHVDVBdm5FN3pUM0NxNTdKMW1LNWRybEhoaWEzaWFVckl2ZENJWFRMNTVkN3lHNFl3YjYxMk1qZzlETTVzcERYYnl6OHlMcnZEWjhTQ0FvYnVEME5fTHRLb05wQkQ5WmNyMTRvaTdHcU01WkVKRXE1ZVB1dTNDZ3ZDcFpSd3Y0WUx5TkxoWDlyZURmUmxlODVwYnZ1WHdaQjduM3h3WHFsUlNrLW9yN3NUQ280c2JzQUZYbk9fRGxEVTF3b2J5QWFkS2pvbWFFb0pUTkNJUnlN?oc=5"
     },
     {
       "id": "googleplay-1cb2d941-b6bd-48af-bf85-859ad0f0151b",
@@ -356,37 +404,25 @@
         "General feedback"
       ],
       "url": "https://social.cologne/@Kampfteppich/117562272916775519"
-    },
-    {
-      "id": "googleplay-6c944dd4-b83d-451a-bf09-5a5d7bd40542",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "4 Nov 2026",
-      "sentiment": "Positive",
-      "quote": "“My first time using this app, everything went great and parking was hassle-free. However, this second time was extremely disappointing and felt like a complete rip-off. I took the exact same route as before, but now the app doesn't allow you to park the bike where you could last time. Instead, it forces you to look fo…”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=6c944dd4-b83d-451a-bf09-5a5d7bd40542"
     }
   ],
   "sentimentSummary": {
-    "negative": 4,
-    "mixed": 21,
-    "positive": 5
+    "negative": 5,
+    "mixed": 24,
+    "positive": 4
   },
   "themes": [
     {
       "label": "General feedback",
       "count": 23,
-      "trend": "down",
-      "delta": -6
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "vs. Lime",
-      "count": 2,
-      "trend": "down",
-      "delta": -2
+      "count": 5,
+      "trend": "up",
+      "delta": 3
     },
     {
       "label": "Slow zones",
@@ -432,7 +468,7 @@
     },
     {
       "label": "News",
-      "count": 10
+      "count": 13
     },
     {
       "label": "X",
