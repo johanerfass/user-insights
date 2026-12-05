@@ -1,9 +1,22 @@
 {
-  "generatedAt": "2026-12-04T14:33:08.206Z",
-  "checkedLabel": "4 Dec 2026",
+  "generatedAt": "2026-12-05T15:24:27.389Z",
+  "checkedLabel": "5 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
+    {
+      "id": "news-1ddwyls",
+      "source": "News",
+      "market": "Bike Europe",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Düsseldorf requires 15% pedelecs in Lime, Bolt and Voi fleets - Bike Europe”",
+      "themes": [
+        "vs. Lime",
+        "vs. Bolt"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZUs5aFdoMHpUZUFZa0FNeTNNZTF5ZWRYOWdtODF5U2VQSG9hdmZod21rLUJZbGtGdUVjZ0syUGl1SnF3QW9mSmFxV2lPaVRIOWU2X1NCUzhRYjBLUFE3X2x6Q0dWSEc1ZkFuNVpVSmtJb3ZkRFhaMGhfM1NLY1hScW42ZTdmTDJGWW5uSDJOZl8wTTQ?oc=5"
+    },
     {
       "id": "googleplay-0a0ef120-a44b-4fb9-ac53-3c93959d46c1",
       "source": "Google Play",
@@ -40,18 +53,6 @@
         "vs. Bolt"
       ],
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3FOaTZ3cmlUM0NTaFZyb3prRmdaT0V5bVp6RVFGSzI5QTZ0ZUI5T0lqTElmaUdKS0JTRzAyMkUxMjJxYUN6LW9PM3htVnNNLUlGWTc2MUw5SHN6cjd5Uk9TMHVLNDl2bFdXYkNGczBGNi16WUlCcDlCX0NBbnI5b2FuYng5MUphOVF5OVNuc0JBZ1VWNkU1dF9tR1hCZS13WkFXTVJRc3NfQQ?oc=5"
-    },
-    {
-      "id": "news-1s8x2cw",
-      "source": "News",
-      "market": "Witney Gazette",
-      "date": "27 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi e-scooters and e-bikes set for expansion across Oxfordshire - Witney Gazette”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa3VxaUctSkJpLW9wVnhkRWZoMndSR0xWakRvSmVwY1NMcEZhQmNwdFRWUFpPeUlpaEtLTlAySU5NaUhrb3BSZVlBQklDazRwWnZiNHpWYmVNY3p0SW1MZVVnSDVYOHprTjNPQ0lrTVZsdnc0YllHekd4VEJMYk1uaU5QVXFkbmI0dF9DNVBaZTd5OHB2M2JQVlRjbw?oc=5"
     },
     {
       "id": "news-jjkn07",
@@ -236,6 +237,18 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HOHFXSDRiMjAwUGFFcFRrV2Z6dUlLMXUxLW5wLVFVbExBZHIwcVAxM0RHTzZMN09LUWNzRVJGTURCNm5NN1d3Szc1SExLbjEtMnRNVWJnWnRoRUk?oc=5"
     },
     {
+      "id": "news-10qdhz3",
+      "source": "News",
+      "market": "Northamptonshire Telegraph",
+      "date": "17 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“3 million rides on Voi e-scooters in North Northants - Northamptonshire Telegraph”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ05GR3ZaWXRyRkpmQ0NKbHd6WXZHQ1FmbWs3VHNYbGZfNzlhWUFLYW1MaTg0bVNROWhyQUNfWkRQUmo1czBLbVhXLTd2NU8xUURKc1hIeElrYjNtTXg3Y0Q5dk4zTlJ5NW9yeW03MnlRUmV5TnpuR1RTMFNVU0ZmeGdlUjZKMHQ3LXJTQ21uazcxbE8wTkdjWFh3enhoS3ZMbW15Tg?oc=5"
+    },
+    {
       "id": "news-1ms8poa",
       "source": "News",
       "market": "The Herald",
@@ -368,71 +381,35 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=1cb2d941-b6bd-48af-bf85-859ad0f0151b"
-    },
-    {
-      "id": "mastodon-mastodon.social-117564129495139018",
-      "source": "Mastodon",
-      "market": "@aftonbladet@friendica.helvetet.eu",
-      "date": "5 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Göteborg hotar totalförbjuda elsparkcyklar 2028 Göteborg kan stoppa alla elsparkcyklar redan 2028. Uthyrarna får två år på sig att skärpa sig – annars är det slutkört. ”Ett förbud vore en mycket långtgående åtgärd”, svarar Voi till P4 Göteborg.#göteborg #elsparkcyklar #voi Hotar förbjuda elsparkcyklarna”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://friendica.helvetet.eu/display/a7e70941-48954f5e-06688844e1630ccb"
-    },
-    {
-      "id": "mastodon-mastodon.social-117562889388180614",
-      "source": "Mastodon",
-      "market": "@owaincodes@umbracocommunity.social",
-      "date": "5 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“I think it going be the weight of the Voi and lack of gears, that make it tougher on hilly routes. Anyone else found this? #voi”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://umbracocommunity.social/@owaincodes/117562889216022364"
-    },
-    {
-      "id": "mastodon-mastodon.social-117562273003420924",
-      "source": "Mastodon",
-      "market": "@Kampfteppich@social.cologne",
-      "date": "5 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Gut Gutes und rede darüber! T2 war gerade joggen und hat dabei diesen #eRoller aufgehoben. Nur müssen wir nicht darüber reden, da das Vehikel 2x sehr vernehmlich \"Pling, Pling\" von sich gab. Nu ist die halbe Nachbarschaft wach - sorry! #voi”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://social.cologne/@Kampfteppich/117562272916775519"
     }
   ],
   "sentimentSummary": {
     "negative": 5,
-    "mixed": 24,
+    "mixed": 22,
     "positive": 4
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 23,
-      "trend": "flat",
-      "delta": 0
+      "count": 20,
+      "trend": "down",
+      "delta": -3
     },
     {
       "label": "vs. Lime",
-      "count": 5,
+      "count": 6,
       "trend": "up",
-      "delta": 3
+      "delta": 1
+    },
+    {
+      "label": "vs. Bolt",
+      "count": 2,
+      "trend": "up",
+      "delta": 1
     },
     {
       "label": "Slow zones",
       "count": 2,
-      "trend": "flat",
-      "delta": 0
-    },
-    {
-      "label": "vs. Bolt",
-      "count": 1,
       "trend": "flat",
       "delta": 0
     },
@@ -468,7 +445,7 @@
     },
     {
       "label": "News",
-      "count": 13
+      "count": 14
     },
     {
       "label": "X",
@@ -476,7 +453,7 @@
     },
     {
       "label": "Mastodon",
-      "count": 4
+      "count": 1
     },
     {
       "label": "Bluesky",
