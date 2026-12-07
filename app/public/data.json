@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-06T15:27:02.638Z",
-  "checkedLabel": "6 Dec 2026",
+  "generatedAt": "2026-12-07T18:52:17.553Z",
+  "checkedLabel": "7 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
     {
-      "id": "googleplay-087f324e-43cc-4a75-a3b9-1a9b07e615e3",
+      "id": "googleplay-c962e15b-f18b-4acf-96ce-accd472aa857",
       "source": "Google Play",
       "market": "GB",
       "date": "Recent",
+      "sentiment": "Positive",
+      "quote": "“very good ride very pleased with it all round in total honesty thank you”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=c962e15b-f18b-4acf-96ce-accd472aa857"
+    },
+    {
+      "id": "googleplay-087f324e-43cc-4a75-a3b9-1a9b07e615e3",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "4 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“nice bicycle”",
       "themes": [
@@ -20,7 +32,7 @@
       "id": "news-1ddwyls",
       "source": "News",
       "market": "Bike Europe",
-      "date": "Recent",
+      "date": "4 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“Düsseldorf requires 15% pedelecs in Lime, Bolt and Voi fleets - Bike Europe”",
       "themes": [
@@ -40,18 +52,6 @@
         "vs. Lime"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=0a0ef120-a44b-4fb9-ac53-3c93959d46c1"
-    },
-    {
-      "id": "news-1us7j9e",
-      "source": "News",
-      "market": "Edinburgh News",
-      "date": "28 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Disabled people could benefit from e-scooters, say cycle hire operators Voi - Edinburgh News”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWmgxN3hpYnpmR2w5cGVTNi1WLUZqRVAxdzZfdU9RUmw3TzJWMVlQRllGT05ObnhpMS15LVdXcG5QTno5RzdONk81UDhrZjV2SEdJanQ1RlR4UDJvTWZfU29Mc2RsYjZFODlfS1NrVXNXdm9nYTFkZDk3WHRjeVFhanljOFczZ2JzRDhYWmVtODByM3o0M0dxSll0SWg0c1QxVExaSFAzblJOVXZac29tWm1WLUg1SWlzWE1Bdk5RQ1NZNjRudjlYMUZwNGlzdHBYYXRSeFNVM0VlUQ?oc=5"
     },
     {
       "id": "googleplay-9adb1d42-6daf-4a34-b56f-cfa70eea46fb",
@@ -163,18 +163,6 @@
         "vs. Lime"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=540de622-518d-492c-ad1a-c72984ce768e"
-    },
-    {
-      "id": "news-52r5pz",
-      "source": "News",
-      "market": "TransportXtra",
-      "date": "18 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi agrees to withdraw e-bikes from Ealing - TransportXtra”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeXoxMXduM08zQTNYaWlkLWhqUW9Ia2dabXZKV0hoVUxMdTQ0Mmd0ZExwemVBM3N4Si1LaVA3R1haNDI2WGdEYWs1SkJTb3JUUWViam9TV3dWOHhGU1BSbmJHWFVVS1hTbS1VSm9TWkhyQjVSOEFQdTZqaUliajJ5QWxEbHFIWjNXYjY5Y3F6VHlOLU54T0ZWNy1GQ0I5dnBUYlAxYjQ5VFJnb19PWXpmaUwzM3ZLR0NiYXc?oc=5"
     },
     {
       "id": "googleplay-89baa21f-c574-4ec1-8a46-d8371f0b9c75",
@@ -344,37 +332,25 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=17ae9365-2e80-4198-819e-bb9da09c6d33"
-    },
-    {
-      "id": "googleplay-f4679aa4-4d02-437c-bab0-5cd19c9e023c",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "6 Nov 2026",
-      "sentiment": "Positive",
-      "quote": "“excellent except there should be clear guidance where parking is before you start off on your ride”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=f4679aa4-4d02-437c-bab0-5cd19c9e023c"
     }
   ],
   "sentimentSummary": {
     "negative": 4,
-    "mixed": 21,
+    "mixed": 19,
     "positive": 4
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 20,
-      "trend": "flat",
-      "delta": 0
+      "count": 18,
+      "trend": "down",
+      "delta": -2
     },
     {
       "label": "vs. Lime",
       "count": 5,
-      "trend": "down",
-      "delta": -1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "vs. Bolt",
@@ -420,7 +396,7 @@
     },
     {
       "label": "News",
-      "count": 13
+      "count": 11
     },
     {
       "label": "X",
