@@ -1,9 +1,45 @@
 {
-  "generatedAt": "2026-12-07T18:52:17.553Z",
-  "checkedLabel": "7 Dec 2026",
+  "generatedAt": "2026-12-08T17:55:50.783Z",
+  "checkedLabel": "8 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
+    {
+      "id": "news-1ik4hdo",
+      "source": "News",
+      "market": "Zag Daily",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Voi-commissioned study values its UK shared mobility services at £224m - Zag Daily”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1JNMm9IZXhXOEdJRVl3YXAyenlLcG1iNFMtUURUUnhoTlJTZmw4Zjl1RmN3Y2Z2MjdIRkZSXzdpNkE1RFRhXzhVQnQxTXpPNlN0VnF3ejlPdHpsdDNwM3l1WVVYZENIMUFwRVBuamlWYUFubklKcDNFUjlFODNJeVphZW9ncnp2dDNHYWg4WFVfRkVMMFMweXZnRWV1Vlc5R05IVjVxR0k?oc=5"
+    },
+    {
+      "id": "news-n0m9mk",
+      "source": "News",
+      "market": "London Evening Standard",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“South London council hits Lime, Forest and Voi with £500k bill over dumped e-bikes - London Evening Standard”",
+      "themes": [
+        "vs. Lime"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdV83LVFxWlJVX05EY1NnanJoOG9aUThfVFBOZnNFMkVWZDF6aFJaanA4RkttbHZtUG9MWUJNeHJhcmp2S29MZEJxZXREQXNmdGdNT3ZRcGNpZkhxbWY4NjFMMDNXUS14X2Q4NEJocWl5VmRVLXExeFctYmt3SGdiV251dm9YLWZWd3JNdFVSYzVid3U3MXc?oc=5"
+    },
+    {
+      "id": "googleplay-4ecc946a-a286-413a-a888-7adda85d069c",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "Recent",
+      "sentiment": "Positive",
+      "quote": "“Used it for a long time, always a good experience. Also a big plus that it also works with devices without google play services as there is more and more users that use phones like that and some cheap apps delegate their safety to a simple \"is there google\" check... As other users said, when you have to park in a spec…”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=4ecc946a-a286-413a-a888-7adda85d069c"
+    },
     {
       "id": "googleplay-c962e15b-f18b-4acf-96ce-accd472aa857",
       "source": "Google Play",
@@ -320,37 +356,25 @@
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xQWNRd3pRWUpSRHBCckxaLU1mQk1HMGhYOUV5Zi1rSS1ZQlZaeUpjdUFCUzZQd1FucHZocnA1U0J1U2hMdFNob1BHcDBlSWtkUlNsT0NzVE1LeHYxRGxMUks1c3dfUjl2SVgxRm9MUkNyZw?oc=5"
-    },
-    {
-      "id": "googleplay-17ae9365-2e80-4198-819e-bb9da09c6d33",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "8 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“we need option 24 hours pass in London”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=17ae9365-2e80-4198-819e-bb9da09c6d33"
     }
   ],
   "sentimentSummary": {
     "negative": 4,
-    "mixed": 19,
-    "positive": 4
+    "mixed": 20,
+    "positive": 5
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 18,
-      "trend": "down",
-      "delta": -2
+      "count": 19,
+      "trend": "up",
+      "delta": 1
     },
     {
       "label": "vs. Lime",
-      "count": 5,
-      "trend": "flat",
-      "delta": 0
+      "count": 6,
+      "trend": "up",
+      "delta": 1
     },
     {
       "label": "vs. Bolt",
@@ -396,7 +420,7 @@
     },
     {
       "label": "News",
-      "count": 11
+      "count": 13
     },
     {
       "label": "X",
