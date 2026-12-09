@@ -1,9 +1,33 @@
 {
-  "generatedAt": "2026-12-08T17:55:50.783Z",
-  "checkedLabel": "8 Dec 2026",
+  "generatedAt": "2026-12-09T20:18:59.871Z",
+  "checkedLabel": "9 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
+    {
+      "id": "news-tcaof5",
+      "source": "News",
+      "market": "VISION mobility",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Voi-Statistik zu E-Scooter & E-Bikes: Berlin fährt am meisten, Frankfurt liegt pro Kopf vorn - VISION mobility”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2VoWlYzYmJUeExpb2VlYnRwc2syRnA0S0NpTXNCVlhaXzZzalZJWnFPQzlWbFRFWFljdUtTMUVuM3B1QlJpLTBfQlBLZ0ljb2dja0FxUE5nOVU2QWN1bnpJdG15bG9kWURoWUpPdFM1VUNLNjZCLTl0Z201YkNxNWFOcWloWUhGWWYyYWRjeVJWRGQzTEoxWTF6ZENJbXFoQmZ6ak02X01jYW1DM212UmFuY3NOMFNBTExUQURnbmxtRVVvTHU0TG5tUUdvdw?oc=5"
+    },
+    {
+      "id": "news-ygi4u8",
+      "source": "News",
+      "market": "VISION mobility",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Voi statistics on e-scooters & e-bikes: Berlin has the most rides, Frankfurt leads per capita. - VISION mobility”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlI1NTNGY19IV0FqUS1sOGVobml2Y01uMDZGdDVkcjd4aGdRUUdaRHhFWXpvQVdMM0h5ak9SbGhLcEEyOG43c0lxUUJaLVJLYncwdTV6TWVMZ0RHVTN3cjdoSmxwWlZhQmFrOEQ1QVFBdC1PazNxSl81RHE1TllBdU1xLXFzS2tqSFNYWjZJS3hDNE5LaXpobHNVa0ZCa3RHcy15dWVlX2pGNDZNMDdrUkp3QUk4TVZTS2cySzZKbHlqZTIxWnJuTVVyUHd0SlQwVlE?oc=5"
+    },
     {
       "id": "news-1ik4hdo",
       "source": "News",
@@ -44,7 +68,7 @@
       "id": "googleplay-c962e15b-f18b-4acf-96ce-accd472aa857",
       "source": "Google Play",
       "market": "GB",
-      "date": "Recent",
+      "date": "6 Dec 2026",
       "sentiment": "Positive",
       "quote": "“very good ride very pleased with it all round in total honesty thank you”",
       "themes": [
@@ -199,6 +223,18 @@
         "vs. Lime"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=540de622-518d-492c-ad1a-c72984ce768e"
+    },
+    {
+      "id": "news-52r5pz",
+      "source": "News",
+      "market": "TransportXtra",
+      "date": "18 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“Voi agrees to withdraw e-bikes from Ealing - TransportXtra”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeXoxMXduM08zQTNYaWlkLWhqUW9Ia2dabXZKV0hoVUxMdTQ0Mmd0ZExwemVBM3N4Si1LaVA3R1haNDI2WGdEYWs1SkJTb3JUUWViam9TV3dWOHhGU1BSbmJHWFVVS1hTbS1VSm9TWkhyQjVSOEFQdTZqaUliajJ5QWxEbHFIWjNXYjY5Y3F6VHlOLU54T0ZWNy1GQ0I5dnBUYlAxYjQ5VFJnb19PWXpmaUwzM3ZLR0NiYXc?oc=5"
     },
     {
       "id": "googleplay-89baa21f-c574-4ec1-8a46-d8371f0b9c75",
@@ -360,21 +396,21 @@
   ],
   "sentimentSummary": {
     "negative": 4,
-    "mixed": 20,
+    "mixed": 23,
     "positive": 5
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 19,
+      "count": 22,
       "trend": "up",
-      "delta": 1
+      "delta": 3
     },
     {
       "label": "vs. Lime",
       "count": 6,
-      "trend": "up",
-      "delta": 1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "vs. Bolt",
@@ -420,7 +456,7 @@
     },
     {
       "label": "News",
-      "count": 13
+      "count": 16
     },
     {
       "label": "X",
