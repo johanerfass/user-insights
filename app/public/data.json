@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-09T20:18:59.871Z",
-  "checkedLabel": "9 Dec 2026",
+  "generatedAt": "2026-12-10T22:13:15.879Z",
+  "checkedLabel": "10 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
+    {
+      "id": "news-9hf48v",
+      "source": "News",
+      "market": "Lübecker Nachrichten",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Voi in Lübeck: Nutzer legten über zwei Millionen Kilometer zurück - Lübecker Nachrichten”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNkNEazdjVFJodU5HRlA5WjczM1dQNTA5dXhLaW55bHBPM1J5SHdxZU91SmNjY1BveURScUxwYXlkLTROLUZ0ckZlVGhCTU9tbDQwSnRIVHhycHhnRXVUbTFaUmU1NTZ2XzQ2UzZEcS1mc2NNMm1yUHJZYlY5MDFNNlhERzdpZUpWWnhmZTdvbmF6TGw0WTB3VUlTR2hUZERaM1hCS0pSXzNkWFo1ZGxjamdGeXdXdzFtSEc5ZXVlaDN6YUgwUWMwcmpTcVNKOHhVUG9yVWREd9IB8wFBVV95cUxOU3dfZkUwYlZ1bGNQZEpGaXYwS1RfYzJJZnBpc1V5Q21rWFdxeTExLXJxOFFIaVpha1cwNzk2WlNETlRzR2Z5UUd2TEVUbFdwM3RxbHRVb3p3eHBEVy1rODVwNHdMbkItelBOR1AxV2ZLVVB1d21PNjdJMzJOT2pjRmE2MzBfU0c4NWducTZ1WVY5Vkc2cDNnQ3h5MVNDOE9aTC1BbW5MNUVya3pWbk1zX283bkx3aExjOWNMVENmT0Rzc0RQN1V6RVoxVC1oRmQzSHl0RzhlVU0yRDF6a20xeFdrUzV1S2ZvU2IyTE5JOFljR28?oc=5"
+    },
     {
       "id": "news-tcaof5",
       "source": "News",
@@ -29,6 +41,18 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlI1NTNGY19IV0FqUS1sOGVobml2Y01uMDZGdDVkcjd4aGdRUUdaRHhFWXpvQVdMM0h5ak9SbGhLcEEyOG43c0lxUUJaLVJLYncwdTV6TWVMZ0RHVTN3cjdoSmxwWlZhQmFrOEQ1QVFBdC1PazNxSl81RHE1TllBdU1xLXFzS2tqSFNYWjZJS3hDNE5LaXpobHNVa0ZCa3RHcy15dWVlX2pGNDZNMDdrUkp3QUk4TVZTS2cySzZKbHlqZTIxWnJuTVVyUHd0SlQwVlE?oc=5"
     },
     {
+      "id": "googleplay-bc461a58-14b6-4e0f-bcf2-872897fab57b",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“the vehicles aren't always in best shape but there's a lot of them and it's very affordable”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=bc461a58-14b6-4e0f-bcf2-872897fab57b"
+    },
+    {
       "id": "news-1ik4hdo",
       "source": "News",
       "market": "Zag Daily",
@@ -41,22 +65,10 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1JNMm9IZXhXOEdJRVl3YXAyenlLcG1iNFMtUURUUnhoTlJTZmw4Zjl1RmN3Y2Z2MjdIRkZSXzdpNkE1RFRhXzhVQnQxTXpPNlN0VnF3ejlPdHpsdDNwM3l1WVVYZENIMUFwRVBuamlWYUFubklKcDNFUjlFODNJeVphZW9ncnp2dDNHYWg4WFVfRkVMMFMweXZnRWV1Vlc5R05IVjVxR0k?oc=5"
     },
     {
-      "id": "news-n0m9mk",
-      "source": "News",
-      "market": "London Evening Standard",
-      "date": "Recent",
-      "sentiment": "Mixed",
-      "quote": "“South London council hits Lime, Forest and Voi with £500k bill over dumped e-bikes - London Evening Standard”",
-      "themes": [
-        "vs. Lime"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdV83LVFxWlJVX05EY1NnanJoOG9aUThfVFBOZnNFMkVWZDF6aFJaanA4RkttbHZtUG9MWUJNeHJhcmp2S29MZEJxZXREQXNmdGdNT3ZRcGNpZkhxbWY4NjFMMDNXUS14X2Q4NEJocWl5VmRVLXExeFctYmt3SGdiV251dm9YLWZWd3JNdFVSYzVid3U3MXc?oc=5"
-    },
-    {
       "id": "googleplay-4ecc946a-a286-413a-a888-7adda85d069c",
       "source": "Google Play",
       "market": "GB",
-      "date": "Recent",
+      "date": "7 Dec 2026",
       "sentiment": "Positive",
       "quote": "“Used it for a long time, always a good experience. Also a big plus that it also works with devices without google play services as there is more and more users that use phones like that and some cheap apps delegate their safety to a simple \"is there google\" check... As other users said, when you have to park in a spec…”",
       "themes": [
@@ -126,17 +138,16 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=9adb1d42-6daf-4a34-b56f-cfa70eea46fb"
     },
     {
-      "id": "news-1uwtkmy",
-      "source": "News",
-      "market": "Zag Daily",
+      "id": "googleplay-d1039da3-b0d0-430a-beb3-55d0e23d88c3",
+      "source": "Google Play",
+      "market": "GB",
       "date": "27 Nov 2026",
       "sentiment": "Mixed",
-      "quote": "“Düsseldorf renews shared micromobility contracts for Lime, Bolt and Voi - Zag Daily”",
+      "quote": "“Horrible app. Parking takes ages to find and also it restricts you going someplace. Stupidest app invented and I hope this evil company suffers.”",
       "themes": [
-        "vs. Lime",
-        "vs. Bolt"
+        "General feedback"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3FOaTZ3cmlUM0NTaFZyb3prRmdaT0V5bVp6RVFGSzI5QTZ0ZUI5T0lqTElmaUdKS0JTRzAyMkUxMjJxYUN6LW9PM3htVnNNLUlGWTc2MUw5SHN6cjd5Uk9TMHVLNDl2bFdXYkNGczBGNi16WUlCcDlCX0NBbnI5b2FuYng5MUphOVF5OVNuc0JBZ1VWNkU1dF9tR1hCZS13WkFXTVJRc3NfQQ?oc=5"
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=d1039da3-b0d0-430a-beb3-55d0e23d88c3"
     },
     {
       "id": "news-jjkn07",
@@ -149,18 +160,6 @@
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHZUSkx1X3R5eTlvQmV6RTZRUzlhWkhFZ3lxdzdIRHM0WkxJX1d1SWZaSzA5bm8zTXlqWGU3Z3lhOHVGQlhTWWdGZm1aNHAzUFRRdE1qS2l5WW45bVZIb0hnRmtIYnhsLTVlRFpwQmVIUTRoUW5WNnhtX25WNjFJUzF3RGVwTEM1cG1LcmVUYUlwdmRILTlJ?oc=5"
-    },
-    {
-      "id": "googleplay-d1039da3-b0d0-430a-beb3-55d0e23d88c3",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "27 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Horrible app. Parking takes ages to find and also it restricts you going someplace. Stupidest app invented and I hope this evil company suffers.”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=d1039da3-b0d0-430a-beb3-55d0e23d88c3"
     },
     {
       "id": "news-1wsault",
@@ -367,68 +366,43 @@
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNXFSdS15R29Yd0kwbmlBX05zQXNqSXl3SzZSel8zUk9iVEk4TlozbTVlQ1RZNmZZZzNLMlFIMEtPY3JsNEIteXg5TERmUzBReTBteHhLbzMzQ3AtckxFUWZPeGlWcHk2X0hodDlqMDFRTUNQcERlVGFtRVBDdWdGelV0RVYyQU40cDBIckx2MFByWVZBTHZHZA?oc=5"
-    },
-    {
-      "id": "mastodon-mastodon.social-117594421443565373",
-      "source": "Mastodon",
-      "market": "@blackfordsaferoutes.co.uk@bsky.brid.gy",
-      "date": "10 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“90mph?!!! We know how to geofence vehicles to keep them to the speed limit #Voi hire bikes can do that today So why can’t cars be made to stick to the speed limit? (And that’s before we even get on to AVs) RE: https://bsky.app/profile/did:plc:pchnq7klmm3ejqduuqaqrsd6/post/3mzyd4lmacc27”",
-      "themes": [
-        "Geofencing",
-        "Slow zones"
-      ],
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:nwc73wefk6c27hdvv4mdjbhx/post/3mzyhbmafec2h"
-    },
-    {
-      "id": "news-113zyuy",
-      "source": "News",
-      "market": "Road.cc",
-      "date": "10 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi pulls out of borough and slams “unfair, exclusionary” policies after council withdrew licence and threatened to impound bikes in garage | electric bike reviews, buying advice and news - ebiketips - Road.cc”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xQWNRd3pRWUpSRHBCckxaLU1mQk1HMGhYOUV5Zi1rSS1ZQlZaeUpjdUFCUzZQd1FucHZocnA1U0J1U2hMdFNob1BHcDBlSWtkUlNsT0NzVE1LeHYxRGxMUks1c3dfUjl2SVgxRm9MUkNyZw?oc=5"
     }
   ],
   "sentimentSummary": {
     "negative": 4,
-    "mixed": 23,
+    "mixed": 21,
     "positive": 5
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 22,
+      "count": 23,
       "trend": "up",
-      "delta": 3
+      "delta": 1
     },
     {
       "label": "vs. Lime",
-      "count": 6,
-      "trend": "flat",
-      "delta": 0
+      "count": 4,
+      "trend": "down",
+      "delta": -2
     },
     {
       "label": "vs. Bolt",
-      "count": 2,
-      "trend": "flat",
-      "delta": 0
-    },
-    {
-      "label": "Slow zones",
-      "count": 2,
-      "trend": "flat",
-      "delta": 0
+      "count": 1,
+      "trend": "down",
+      "delta": -1
     },
     {
       "label": "vs. Dott",
       "count": 1,
       "trend": "flat",
       "delta": 0
+    },
+    {
+      "label": "Slow zones",
+      "count": 1,
+      "trend": "down",
+      "delta": -1
     },
     {
       "label": "Parking data",
@@ -448,7 +422,7 @@
     },
     {
       "label": "Google Play",
-      "count": 15
+      "count": 16
     },
     {
       "label": "Reddit",
@@ -456,7 +430,7 @@
     },
     {
       "label": "News",
-      "count": 16
+      "count": 14
     },
     {
       "label": "X",
@@ -464,7 +438,7 @@
     },
     {
       "label": "Mastodon",
-      "count": 1
+      "count": 0
     },
     {
       "label": "Bluesky",
