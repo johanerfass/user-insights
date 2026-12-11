@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-10T22:13:15.879Z",
-  "checkedLabel": "10 Dec 2026",
+  "generatedAt": "2026-12-11T23:05:53.510Z",
+  "checkedLabel": "11 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
+    {
+      "id": "news-1coe75v",
+      "source": "News",
+      "market": "City AM",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Voi open to buying rivals in bid to dominate London’s e-bike market - City AM”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVVWV0lRMFVDZzlKdXlLVkJlMlhQUWRLUGNNWGtCUUlIQXJtazZueWR3aDl2eGNULTlpRG1wczFVZ2ZyUGVVYjlDb1lQVFZqTEdUZTFWbWttRGZqRmJQdmFnOHgwY0lJVmdvTS0zN0FKcE1ZZExKNnJELUFCMFh1LXptV1Y0QnpVMFQ4bGhWZC1teURk?oc=5"
+    },
     {
       "id": "news-9hf48v",
       "source": "News",
@@ -56,7 +68,7 @@
       "id": "news-1ik4hdo",
       "source": "News",
       "market": "Zag Daily",
-      "date": "Recent",
+      "date": "8 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“Voi-commissioned study values its UK shared mobility services at £224m - Zag Daily”",
       "themes": [
@@ -99,19 +111,6 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=087f324e-43cc-4a75-a3b9-1a9b07e615e3"
-    },
-    {
-      "id": "news-1ddwyls",
-      "source": "News",
-      "market": "Bike Europe",
-      "date": "4 Dec 2026",
-      "sentiment": "Mixed",
-      "quote": "“Düsseldorf requires 15% pedelecs in Lime, Bolt and Voi fleets - Bike Europe”",
-      "themes": [
-        "vs. Lime",
-        "vs. Bolt"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZUs5aFdoMHpUZUFZa0FNeTNNZTF5ZWRYOWdtODF5U2VQSG9hdmZod21rLUJZbGtGdUVjZ0syUGl1SnF3QW9mSmFxV2lPaVRIOWU2X1NCUzhRYjBLUFE3X2x6Q0dWSEc1ZkFuNVpVSmtJb3ZkRFhaMGhfM1NLY1hScW42ZTdmTDJGWW5uSDJOZl8wTTQ?oc=5"
     },
     {
       "id": "googleplay-0a0ef120-a44b-4fb9-ac53-3c93959d46c1",
@@ -222,6 +221,18 @@
         "vs. Lime"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=540de622-518d-492c-ad1a-c72984ce768e"
+    },
+    {
+      "id": "news-1tr7mgq",
+      "source": "News",
+      "market": "Oxford Mail",
+      "date": "19 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“Oxford riders still pay more than Londoners despite Voi price cuts - Oxford Mail”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWRSVTA4SEN0a0lPU05qUzVHRVpQb3VIc2VodjFPcWNWVl92eWl3VWloUW5xaDVneUItWDJWajkxNkxFNEoyY1FNc2NKMFc3TVYwYTZla21fMHY3MjJfTnZRQ0tnOWI2UlpGTTlnSW5WYmZ6bU12OXZiQzV2UWdsSTcxZzdndWtuU0Y2NUxEci1SYjBJ?oc=5"
     },
     {
       "id": "news-52r5pz",
@@ -354,18 +365,6 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=0090e5eb-e5d1-4e99-9927-9e7f775a082a"
-    },
-    {
-      "id": "news-1gkbm4a",
-      "source": "News",
-      "market": "City AM",
-      "date": "11 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi forced out of Ealing after threat to revoke UK-wide accreditation - City AM”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNXFSdS15R29Yd0kwbmlBX05zQXNqSXl3SzZSel8zUk9iVEk4TlozbTVlQ1RZNmZZZzNLMlFIMEtPY3JsNEIteXg5TERmUzBReTBteHhLbzMzQ3AtckxFUWZPeGlWcHk2X0hodDlqMDFRTUNQcERlVGFtRVBDdWdGelV0RVYyQU40cDBIckx2MFByWVZBTHZHZA?oc=5"
     }
   ],
   "sentimentSummary": {
@@ -376,19 +375,13 @@
   "themes": [
     {
       "label": "General feedback",
-      "count": 23,
+      "count": 24,
       "trend": "up",
       "delta": 1
     },
     {
       "label": "vs. Lime",
-      "count": 4,
-      "trend": "down",
-      "delta": -2
-    },
-    {
-      "label": "vs. Bolt",
-      "count": 1,
+      "count": 3,
       "trend": "down",
       "delta": -1
     },
@@ -401,14 +394,20 @@
     {
       "label": "Slow zones",
       "count": 1,
-      "trend": "down",
-      "delta": -1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "Parking data",
       "count": 1,
       "trend": "flat",
       "delta": 0
+    },
+    {
+      "label": "Street clutter",
+      "count": 1,
+      "trend": "up",
+      "delta": 1
     }
   ],
   "sources": [
