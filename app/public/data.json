@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-11T23:05:53.510Z",
-  "checkedLabel": "11 Dec 2026",
+  "generatedAt": "2026-12-12T21:51:18.185Z",
+  "checkedLabel": "12 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
+    {
+      "id": "googleplay-ccd40dbe-719f-46bc-9035-2c9ecf1e890b",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“a bit stiff all raund”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=ccd40dbe-719f-46bc-9035-2c9ecf1e890b"
+    },
     {
       "id": "news-1coe75v",
       "source": "News",
@@ -29,22 +41,10 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNkNEazdjVFJodU5HRlA5WjczM1dQNTA5dXhLaW55bHBPM1J5SHdxZU91SmNjY1BveURScUxwYXlkLTROLUZ0ckZlVGhCTU9tbDQwSnRIVHhycHhnRXVUbTFaUmU1NTZ2XzQ2UzZEcS1mc2NNMm1yUHJZYlY5MDFNNlhERzdpZUpWWnhmZTdvbmF6TGw0WTB3VUlTR2hUZERaM1hCS0pSXzNkWFo1ZGxjamdGeXdXdzFtSEc5ZXVlaDN6YUgwUWMwcmpTcVNKOHhVUG9yVWREd9IB8wFBVV95cUxOU3dfZkUwYlZ1bGNQZEpGaXYwS1RfYzJJZnBpc1V5Q21rWFdxeTExLXJxOFFIaVpha1cwNzk2WlNETlRzR2Z5UUd2TEVUbFdwM3RxbHRVb3p3eHBEVy1rODVwNHdMbkItelBOR1AxV2ZLVVB1d21PNjdJMzJOT2pjRmE2MzBfU0c4NWducTZ1WVY5Vkc2cDNnQ3h5MVNDOE9aTC1BbW5MNUVya3pWbk1zX283bkx3aExjOWNMVENmT0Rzc0RQN1V6RVoxVC1oRmQzSHl0RzhlVU0yRDF6a20xeFdrUzV1S2ZvU2IyTE5JOFljR28?oc=5"
     },
     {
-      "id": "news-tcaof5",
-      "source": "News",
-      "market": "VISION mobility",
-      "date": "Recent",
-      "sentiment": "Mixed",
-      "quote": "“Voi-Statistik zu E-Scooter & E-Bikes: Berlin fährt am meisten, Frankfurt liegt pro Kopf vorn - VISION mobility”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2VoWlYzYmJUeExpb2VlYnRwc2syRnA0S0NpTXNCVlhaXzZzalZJWnFPQzlWbFRFWFljdUtTMUVuM3B1QlJpLTBfQlBLZ0ljb2dja0FxUE5nOVU2QWN1bnpJdG15bG9kWURoWUpPdFM1VUNLNjZCLTl0Z201YkNxNWFOcWloWUhGWWYyYWRjeVJWRGQzTEoxWTF6ZENJbXFoQmZ6ak02X01jYW1DM212UmFuY3NOMFNBTExUQURnbmxtRVVvTHU0TG5tUUdvdw?oc=5"
-    },
-    {
       "id": "news-ygi4u8",
       "source": "News",
       "market": "VISION mobility",
-      "date": "Recent",
+      "date": "9 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“Voi statistics on e-scooters & e-bikes: Berlin has the most rides, Frankfurt leads per capita. - VISION mobility”",
       "themes": [
@@ -53,10 +53,22 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlI1NTNGY19IV0FqUS1sOGVobml2Y01uMDZGdDVkcjd4aGdRUUdaRHhFWXpvQVdMM0h5ak9SbGhLcEEyOG43c0lxUUJaLVJLYncwdTV6TWVMZ0RHVTN3cjdoSmxwWlZhQmFrOEQ1QVFBdC1PazNxSl81RHE1TllBdU1xLXFzS2tqSFNYWjZJS3hDNE5LaXpobHNVa0ZCa3RHcy15dWVlX2pGNDZNMDdrUkp3QUk4TVZTS2cySzZKbHlqZTIxWnJuTVVyUHd0SlQwVlE?oc=5"
     },
     {
+      "id": "news-tcaof5",
+      "source": "News",
+      "market": "VISION mobility",
+      "date": "9 Dec 2026",
+      "sentiment": "Mixed",
+      "quote": "“Voi-Statistik zu E-Scooter & E-Bikes: Berlin fährt am meisten, Frankfurt liegt pro Kopf vorn - VISION mobility”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2VoWlYzYmJUeExpb2VlYnRwc2syRnA0S0NpTXNCVlhaXzZzalZJWnFPQzlWbFRFWFljdUtTMUVuM3B1QlJpLTBfQlBLZ0ljb2dja0FxUE5nOVU2QWN1bnpJdG15bG9kWURoWUpPdFM1VUNLNjZCLTl0Z201YkNxNWFOcWloWUhGWWYyYWRjeVJWRGQzTEoxWTF6ZENJbXFoQmZ6ak02X01jYW1DM212UmFuY3NOMFNBTExUQURnbmxtRVVvTHU0TG5tUUdvdw?oc=5"
+    },
+    {
       "id": "googleplay-bc461a58-14b6-4e0f-bcf2-872897fab57b",
       "source": "Google Play",
       "market": "GB",
-      "date": "Recent",
+      "date": "9 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“the vehicles aren't always in best shape but there's a lot of them and it's very affordable”",
       "themes": [
@@ -331,16 +343,16 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxdnhsT2lwUVBlR3k4c3NtaTZFYVUtZ0JtQ1JEVWtUUENMYXZIMnNNTml0cG81aS1oNG40bW9xajZqeVRXcUhrZ3NBeDNSX0pZZmQ2Ulk4ZjZUOEZscnJmUXRPTl9XT2ZJb2tzNlUyY29Kc0hzV2xjaU93?oc=5"
     },
     {
-      "id": "news-1ms8poa",
+      "id": "news-1b6vik7",
       "source": "News",
-      "market": "The Herald",
+      "market": "Yahoo News UK",
       "date": "16 Nov 2026",
       "sentiment": "Negative",
-      "quote": "“Glasgow Voi to cut prices for higher-volume bundles after complaints over rises - The Herald”",
+      "quote": "“Glasgow e-bike provider Voi to reduce prices after recent complaints - Yahoo News UK”",
       "themes": [
         "General feedback"
       ],
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3NDQzNkYWcwaVpsYktuY3FBWHFrMElVVkF2OGd4RXJoR25oSGhrTUs2Q25oSjhRR3FJODNfYTRDMHdScjdJOW1DS3BzT3QwaS02eG81VTliVVBNdXEtSkVsT01ZY0IyZlBnTzI3T25EM0JuYmIzU2cxbi1meVZVaDVUWk04c19UZmYwS1V2TmFqbzFGMFBF?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QZ1M1aU5qRWtZYWhyQkNlRkdjb1VzNG12Z0UtbDNURllXLUc2S3RMM3J0cGFxZFJiN3VQTzlXZ3VfQm8xZnE3RXhmNnZwbXB6Ri1fSjZjb1NPZ3RmZWl1OTJiSWFEcFpFcWNlSGhkdWpUcWxxb0dv?oc=5"
     },
     {
       "id": "news-8raxgy",
@@ -369,21 +381,21 @@
   ],
   "sentimentSummary": {
     "negative": 4,
-    "mixed": 21,
+    "mixed": 22,
     "positive": 5
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 24,
+      "count": 25,
       "trend": "up",
       "delta": 1
     },
     {
       "label": "vs. Lime",
       "count": 3,
-      "trend": "down",
-      "delta": -1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "vs. Dott",
@@ -406,8 +418,8 @@
     {
       "label": "Street clutter",
       "count": 1,
-      "trend": "up",
-      "delta": 1
+      "trend": "flat",
+      "delta": 0
     }
   ],
   "sources": [
@@ -421,7 +433,7 @@
     },
     {
       "label": "Google Play",
-      "count": 16
+      "count": 17
     },
     {
       "label": "Reddit",
