@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T21:51:18.185Z",
-  "checkedLabel": "12 Dec 2026",
+  "generatedAt": "2026-12-13T21:08:19.843Z",
+  "checkedLabel": "13 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
@@ -20,7 +20,7 @@
       "id": "news-1coe75v",
       "source": "News",
       "market": "City AM",
-      "date": "Recent",
+      "date": "10 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“Voi open to buying rivals in bid to dominate London’s e-bike market - City AM”",
       "themes": [
@@ -32,25 +32,13 @@
       "id": "news-9hf48v",
       "source": "News",
       "market": "Lübecker Nachrichten",
-      "date": "Recent",
+      "date": "10 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“Voi in Lübeck: Nutzer legten über zwei Millionen Kilometer zurück - Lübecker Nachrichten”",
       "themes": [
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNkNEazdjVFJodU5HRlA5WjczM1dQNTA5dXhLaW55bHBPM1J5SHdxZU91SmNjY1BveURScUxwYXlkLTROLUZ0ckZlVGhCTU9tbDQwSnRIVHhycHhnRXVUbTFaUmU1NTZ2XzQ2UzZEcS1mc2NNMm1yUHJZYlY5MDFNNlhERzdpZUpWWnhmZTdvbmF6TGw0WTB3VUlTR2hUZERaM1hCS0pSXzNkWFo1ZGxjamdGeXdXdzFtSEc5ZXVlaDN6YUgwUWMwcmpTcVNKOHhVUG9yVWREd9IB8wFBVV95cUxOU3dfZkUwYlZ1bGNQZEpGaXYwS1RfYzJJZnBpc1V5Q21rWFdxeTExLXJxOFFIaVpha1cwNzk2WlNETlRzR2Z5UUd2TEVUbFdwM3RxbHRVb3p3eHBEVy1rODVwNHdMbkItelBOR1AxV2ZLVVB1d21PNjdJMzJOT2pjRmE2MzBfU0c4NWducTZ1WVY5Vkc2cDNnQ3h5MVNDOE9aTC1BbW5MNUVya3pWbk1zX283bkx3aExjOWNMVENmT0Rzc0RQN1V6RVoxVC1oRmQzSHl0RzhlVU0yRDF6a20xeFdrUzV1S2ZvU2IyTE5JOFljR28?oc=5"
-    },
-    {
-      "id": "news-ygi4u8",
-      "source": "News",
-      "market": "VISION mobility",
-      "date": "9 Dec 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi statistics on e-scooters & e-bikes: Berlin has the most rides, Frankfurt leads per capita. - VISION mobility”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlI1NTNGY19IV0FqUS1sOGVobml2Y01uMDZGdDVkcjd4aGdRUUdaRHhFWXpvQVdMM0h5ak9SbGhLcEEyOG43c0lxUUJaLVJLYncwdTV6TWVMZ0RHVTN3cjdoSmxwWlZhQmFrOEQ1QVFBdC1PazNxSl81RHE1TllBdU1xLXFzS2tqSFNYWjZJS3hDNE5LaXpobHNVa0ZCa3RHcy15dWVlX2pGNDZNMDdrUkp3QUk4TVZTS2cySzZKbHlqZTIxWnJuTVVyUHd0SlQwVlE?oc=5"
     },
     {
       "id": "news-tcaof5",
@@ -247,18 +235,6 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWRSVTA4SEN0a0lPU05qUzVHRVpQb3VIc2VodjFPcWNWVl92eWl3VWloUW5xaDVneUItWDJWajkxNkxFNEoyY1FNc2NKMFc3TVYwYTZla21fMHY3MjJfTnZRQ0tnOWI2UlpGTTlnSW5WYmZ6bU12OXZiQzV2UWdsSTcxZzdndWtuU0Y2NUxEci1SYjBJ?oc=5"
     },
     {
-      "id": "news-52r5pz",
-      "source": "News",
-      "market": "TransportXtra",
-      "date": "18 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi agrees to withdraw e-bikes from Ealing - TransportXtra”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeXoxMXduM08zQTNYaWlkLWhqUW9Ia2dabXZKV0hoVUxMdTQ0Mmd0ZExwemVBM3N4Si1LaVA3R1haNDI2WGdEYWs1SkJTb3JUUWViam9TV3dWOHhGU1BSbmJHWFVVS1hTbS1VSm9TWkhyQjVSOEFQdTZqaUliajJ5QWxEbHFIWjNXYjY5Y3F6VHlOLU54T0ZWNy1GQ0I5dnBUYlAxYjQ5VFJnb19PWXpmaUwzM3ZLR0NiYXc?oc=5"
-    },
-    {
       "id": "googleplay-89baa21f-c574-4ec1-8a46-d8371f0b9c75",
       "source": "Google Play",
       "market": "GB",
@@ -307,18 +283,6 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=3065de1d-6e36-4615-bcc5-c9d7e708a1d1"
     },
     {
-      "id": "news-129ixfa",
-      "source": "News",
-      "market": "BBC",
-      "date": "17 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“E-scooter operator Voi can double fleet size across Slough borough - BBC”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HOHFXSDRiMjAwUGFFcFRrV2Z6dUlLMXUxLW5wLVFVbExBZHIwcVAxM0RHTzZMN09LUWNzRVJGTURCNm5NN1d3Szc1SExLbjEtMnRNVWJnWnRoRUk?oc=5"
-    },
-    {
       "id": "news-10qdhz3",
       "source": "News",
       "market": "Northamptonshire Telegraph",
@@ -329,6 +293,18 @@
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ05GR3ZaWXRyRkpmQ0NKbHd6WXZHQ1FmbWs3VHNYbGZfNzlhWUFLYW1MaTg0bVNROWhyQUNfWkRQUmo1czBLbVhXLTd2NU8xUURKc1hIeElrYjNtTXg3Y0Q5dk4zTlJ5NW9yeW03MnlRUmV5TnpuR1RTMFNVU0ZmeGdlUjZKMHQ3LXJTQ21uazcxbE8wTkdjWFh3enhoS3ZMbW15Tg?oc=5"
+    },
+    {
+      "id": "news-129ixfa",
+      "source": "News",
+      "market": "BBC",
+      "date": "17 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“E-scooter operator Voi can double fleet size across Slough borough - BBC”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HOHFXSDRiMjAwUGFFcFRrV2Z6dUlLMXUxLW5wLVFVbExBZHIwcVAxM0RHTzZMN09LUWNzRVJGTURCNm5NN1d3Szc1SExLbjEtMnRNVWJnWnRoRUk?oc=5"
     },
     {
       "id": "news-so4kqd",
@@ -343,53 +319,29 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxdnhsT2lwUVBlR3k4c3NtaTZFYVUtZ0JtQ1JEVWtUUENMYXZIMnNNTml0cG81aS1oNG40bW9xajZqeVRXcUhrZ3NBeDNSX0pZZmQ2Ulk4ZjZUOEZscnJmUXRPTl9XT2ZJb2tzNlUyY29Kc0hzV2xjaU93?oc=5"
     },
     {
-      "id": "news-1b6vik7",
+      "id": "news-1ms8poa",
       "source": "News",
-      "market": "Yahoo News UK",
+      "market": "The Herald",
       "date": "16 Nov 2026",
       "sentiment": "Negative",
-      "quote": "“Glasgow e-bike provider Voi to reduce prices after recent complaints - Yahoo News UK”",
+      "quote": "“Glasgow Voi to cut prices for higher-volume bundles after complaints over rises - The Herald”",
       "themes": [
         "General feedback"
       ],
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QZ1M1aU5qRWtZYWhyQkNlRkdjb1VzNG12Z0UtbDNURllXLUc2S3RMM3J0cGFxZFJiN3VQTzlXZ3VfQm8xZnE3RXhmNnZwbXB6Ri1fSjZjb1NPZ3RmZWl1OTJiSWFEcFpFcWNlSGhkdWpUcWxxb0dv?oc=5"
-    },
-    {
-      "id": "news-8raxgy",
-      "source": "News",
-      "market": "EalingToday.co.uk",
-      "date": "13 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi Completely Withdraws its e-bikes from Ealing Borough - EalingToday.co.uk”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpNzhJdzYwOFROUnRhcDg5UG4tM05UUFhBdnV1X01xM1N6ZFJZQUo2VHNLNVRtWXJhLU5RdEtza0d1QkRqQlYybkJJMHpobUluZnRlZks3UGljSUVHMnlkclBmZFhmZjl5cXpIWGE5bUI?oc=5"
-    },
-    {
-      "id": "googleplay-0090e5eb-e5d1-4e99-9927-9e7f775a082a",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "13 Nov 2026",
-      "sentiment": "Positive",
-      "quote": "“Very reliable.”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=0090e5eb-e5d1-4e99-9927-9e7f775a082a"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3NDQzNkYWcwaVpsYktuY3FBWHFrMElVVkF2OGd4RXJoR25oSGhrTUs2Q25oSjhRR3FJODNfYTRDMHdScjdJOW1DS3BzT3QwaS02eG81VTliVVBNdXEtSkVsT01ZY0IyZlBnTzI3T25EM0JuYmIzU2cxbi1meVZVaDVUWk04c19UZmYwS1V2TmFqbzFGMFBF?oc=5"
     }
   ],
   "sentimentSummary": {
     "negative": 4,
-    "mixed": 22,
-    "positive": 5
+    "mixed": 19,
+    "positive": 4
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 25,
-      "trend": "up",
-      "delta": 1
+      "count": 21,
+      "trend": "down",
+      "delta": -4
     },
     {
       "label": "vs. Lime",
@@ -433,7 +385,7 @@
     },
     {
       "label": "Google Play",
-      "count": 17
+      "count": 16
     },
     {
       "label": "Reddit",
@@ -441,7 +393,7 @@
     },
     {
       "label": "News",
-      "count": 14
+      "count": 11
     },
     {
       "label": "X",
