@@ -1,14 +1,50 @@
 {
-  "generatedAt": "2026-12-13T21:08:19.843Z",
-  "checkedLabel": "13 Dec 2026",
+  "generatedAt": "2026-12-15T01:05:30.661Z",
+  "checkedLabel": "15 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
     {
+      "id": "mastodon-mastodon.social-117784084627392514",
+      "source": "Mastodon",
+      "market": "@pedelec_news@bizzfed.de",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Das HPP Mobilitätsanbieter-Ranking 2026 zeigt: #nextbike bleibt führend im Bike-Sharing, während #Voi erstmals die Spitze im E-Scooter-Sharing übernimmt. https://pedelec-elektro-fahrrad.de/news/nextbike-bleibt-fuehrender-bike-sharing-anbieter-voi-erstmals-spitze-bei-e-scootern/673316/ 📸 HPP Consulting gb”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://bizzfed.de/users/pedelec_news/posts/1884545352353086325"
+    },
+    {
+      "id": "news-1g13wh6",
+      "source": "News",
+      "market": "Pedelecs und E-Bikes",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“nextbike bleibt führender Bike-Sharing-Anbieter – Voi erstmals Spitze bei E-Scootern - Pedelecs und E-Bikes”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUGpuZmZndG1CWlI3OW1WcXJ2VnlUUkY3QUtncGxVQjFUdnd6bEJzTGdpY1d6WExld1d5ZzBhOHRDZEhNYndwRmtJSzh1Y051ODdxS2x6WWRBbV9jV1NEdEhnb2tnLURYQTJYVXluQWVpUXM0dm9RQnlSWnhPSmRIVHI2dy1TU212SHZfSWc0cEtwdzBnMkMyNEg3MldrWVZVT1V2Yi04Q0FSdzM3MXU2Q3FnU3dfQWxtU1psc3F5ekNYQWNLanl5cnUtVQ?oc=5"
+    },
+    {
+      "id": "news-wcm7le",
+      "source": "News",
+      "market": "businessportal24",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“HPP Mobilitätsanbieter-Ranking 2026: Voi übernimmt erstmals die Spitze im E-Scooter-Sharing - businessportal24”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORDNFb2sxQkx1Vl9aakpLaVN0R1JMOUhCNzJ5VG9aV1RnR205SkstS2RUREdJajEwb0U5Mk1hbkJyTmtwZ2VpajZHYUx0WDlCRkhzaExnbDhseGI2eWRGNkJXUGZnRzNxSC1SMDIyRWVjUVVURzNUeTZ2YkhmZVhIU2FGVGJfUnJfTTBNeGhOUVJNVE9QVHlaMUJNMmsyZV9sM2lENU9OMTB5cWxEOFdONk9lRUQ4UG9xMUZuVnVuYUJzLUdGYS1JaDJYV3I0d1BKZmc?oc=5"
+    },
+    {
       "id": "googleplay-ccd40dbe-719f-46bc-9035-2c9ecf1e890b",
       "source": "Google Play",
       "market": "GB",
-      "date": "Recent",
+      "date": "11 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“a bit stiff all raund”",
       "themes": [
@@ -123,6 +159,18 @@
         "vs. Lime"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=0a0ef120-a44b-4fb9-ac53-3c93959d46c1"
+    },
+    {
+      "id": "news-1us7j9e",
+      "source": "News",
+      "market": "Edinburgh News",
+      "date": "28 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“Disabled people could benefit from e-scooters, say cycle hire operators Voi - Edinburgh News”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWmgxN3hpYnpmR2w5cGVTNi1WLUZqRVAxdzZfdU9RUmw3TzJWMVlQRllGT05ObnhpMS15LVdXcG5QTno5RzdONk81UDhrZjV2SEdJanQ1RlR4UDJvTWZfU29Mc2RsYjZFODlfS1NrVXNXdm9nYTFkZDk3WHRjeVFhanljOFczZ2JzRDhYWmVtODByM3o0M0dxSll0SWg0c1QxVExaSFAzblJOVXZac29tWm1WLUg1SWlzWE1Bdk5RQ1NZNjRudjlYMUZwNGlzdHBYYXRSeFNVM0VlUQ?oc=5"
     },
     {
       "id": "googleplay-9adb1d42-6daf-4a34-b56f-cfa70eea46fb",
@@ -333,15 +381,15 @@
   ],
   "sentimentSummary": {
     "negative": 4,
-    "mixed": 19,
+    "mixed": 23,
     "positive": 4
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 21,
-      "trend": "down",
-      "delta": -4
+      "count": 25,
+      "trend": "up",
+      "delta": 4
     },
     {
       "label": "vs. Lime",
@@ -393,7 +441,7 @@
     },
     {
       "label": "News",
-      "count": 11
+      "count": 14
     },
     {
       "label": "X",
@@ -401,7 +449,7 @@
     },
     {
       "label": "Mastodon",
-      "count": 0
+      "count": 1
     },
     {
       "label": "Bluesky",
