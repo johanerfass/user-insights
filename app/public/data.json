@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-16T02:04:59.903Z",
+  "generatedAt": "2026-12-16T16:54:40.399Z",
   "checkedLabel": "16 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
+    {
+      "id": "googleplay-15cc70c4-78c5-410c-bc79-a34b8f1d4629",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Now that we're into winter and the days are darker voi has been disapproving all of my parking photos as \"incorrect parking\" or \"photo quality too low\", if you require well lit photos then dont let us use the bikes after dark. Users shouldn't be penalised for continuing to give you business over the winter when voi bi…”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=15cc70c4-78c5-410c-bc79-a34b8f1d4629"
+    },
     {
       "id": "news-1wrdi4k",
       "source": "News",
@@ -15,6 +27,18 @@
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNckZ6RWVHd2RZTXN4ZjJkR2NmWGZ1bVUzaEZwTGdyY0RZNVdzV2wtcTV6NG93VGt0VGRpNDBNNHRXRC1RMGt6MXdxODhhZnpFSm82Y1FaQndQdGxISzBGYkt3U3NKeEJjeXU2Yzg2Wldoc1JscDdtak5EYjY2VGVSTmdGdXp1OThEd1BsRkkzSm8zc2FRMVcwSXp5Vm9EUnNqa1lVb3hWZVc5WEpxOWdLRGx0cS1iZTA?oc=5"
+    },
+    {
+      "id": "news-16wz9h3",
+      "source": "News",
+      "market": "VISION mobility",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“HPP Ranking 2026: Voi takes the top spot in e-scooter sharing for the first time - VISION mobility”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSGZZLVlMbVdOTWQyVFNxdWNqOFdBWjJlZ3djSnB6Yk1FZHotSjVrcXhPR2FLWHhuMjJVX1BjVVh0X2VvYlZBNXJhNGZBc1BkUmlidGdlMWI2cFRHeUZCcU1BUERrMG44MF9Ec25Mcl9WZ0dGMDB3bnBSclUwdDJoVU10MDh5T2NNNUxLWGRsY1d1eGJQQi0zY05qcXU5R3FLYzJDZjJtWmhRNWZqS1NxdGdDb0hPZzFxN1ZmZktwOFM2Yjky?oc=5"
     },
     {
       "id": "googleplay-f9fdfab7-580f-4953-9fcc-f211ecb78cc4",
@@ -75,18 +99,6 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=ccd40dbe-719f-46bc-9035-2c9ecf1e890b"
-    },
-    {
-      "id": "news-1coe75v",
-      "source": "News",
-      "market": "City AM",
-      "date": "10 Dec 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi open to buying rivals in bid to dominate London’s e-bike market - City AM”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVVWV0lRMFVDZzlKdXlLVkJlMlhQUWRLUGNNWGtCUUlIQXJtazZueWR3aDl2eGNULTlpRG1wczFVZ2ZyUGVVYjlDb1lQVFZqTEdUZTFWbWttRGZqRmJQdmFnOHgwY0lJVmdvTS0zN0FKcE1ZZExKNnJELUFCMFh1LXptV1Y0QnpVMFQ4bGhWZC1teURk?oc=5"
     },
     {
       "id": "news-9hf48v",
@@ -271,6 +283,18 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=73584132-18a1-405f-b233-4e7bc786418c"
     },
     {
+      "id": "news-19ar3zg",
+      "source": "News",
+      "market": "HAZ",
+      "date": "23 Nov 2026",
+      "sentiment": "Mixed",
+      "quote": "“„Anfangs herrschte wilder Westen“: Voi-Chefin Ina Wicker begrüßt Begrenzung von E-Scootern in Hannover - HAZ”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcGZfLVREU3BUTDJNTG5QRXBHVmgzRUtYOUx1azViVmNma1J3R1R1M002a0NSU2xEdWY1REN5UW9ZQ3pFOWVNWlFlR0t5UnZjMkF2WXdwUW9ibzQ5bGRWZFdTVFBvWkx4cDE1eWxVWVhHM3d2Rmd3QXB3ZDZDTnZLc3ZfaUJGclhiSEE0NkpuYjZnaUduY0FYZkhuYXZ3UUtyN0NKak95Y3dXYW5aazVFbDdKa1VZSkdVWXVDRUl1YUJjMnhFZXlhMjJsSXNOOGlJZVBnUWRFR0pFbkRmcWRwOHd6cDBXeUtDNE1HUGVhLXR6d9IBjgJBVV95cUxOUnAzSDc0ZV9NQ3lERXk3ZUZrX0F3d21vcGZzWjZ0cF9MYnJjempkZjZybjRwWWtKdU1hVW5tX2FUd0FEU2xNQzl6Q2gzMEFKT1lBU3RRQk9yUjE1UE1vYlpMODF3U1lMbkROYWlMd1lIbE9hbTlJTjF4RjRrZHJ1a1R3M0ZXX0g1dDJjc3RZZHNTYzBkNGd5TkFLaGNrRUJLOHJTeHpmR01qUk13QWNISy1heUNHNXhuVzRXUWZ1eGoyYkROa1NSelBzemxzREJmUGhSTC00bk5FWjdqdXdHYmpVYVRLdGw2VTZnbF9ZaVhpdGF6RVZTSXpvMEh5UjVSOGVCLUxDcS01RHV2RWc?oc=5"
+    },
+    {
       "id": "googleplay-b9a23524-1efc-4ee6-8c6c-85a1ab013575",
       "source": "Google Play",
       "market": "GB",
@@ -390,43 +414,31 @@
         "vs. Lime"
       ],
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxdnhsT2lwUVBlR3k4c3NtaTZFYVUtZ0JtQ1JEVWtUUENMYXZIMnNNTml0cG81aS1oNG40bW9xajZqeVRXcUhrZ3NBeDNSX0pZZmQ2Ulk4ZjZUOEZscnJmUXRPTl9XT2ZJb2tzNlUyY29Kc0hzV2xjaU93?oc=5"
-    },
-    {
-      "id": "news-1ms8poa",
-      "source": "News",
-      "market": "The Herald",
-      "date": "16 Nov 2026",
-      "sentiment": "Negative",
-      "quote": "“Glasgow Voi to cut prices for higher-volume bundles after complaints over rises - The Herald”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3NDQzNkYWcwaVpsYktuY3FBWHFrMElVVkF2OGd4RXJoR25oSGhrTUs2Q25oSjhRR3FJODNfYTRDMHdScjdJOW1DS3BzT3QwaS02eG81VTliVVBNdXEtSkVsT01ZY0IyZlBnTzI3T25EM0JuYmIzU2cxbi1meVZVaDVUWk04c19UZmYwS1V2TmFqbzFGMFBF?oc=5"
     }
   ],
   "sentimentSummary": {
-    "negative": 4,
-    "mixed": 25,
+    "negative": 3,
+    "mixed": 27,
     "positive": 4
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 26,
+      "count": 27,
       "trend": "up",
       "delta": 1
     },
     {
       "label": "vs. Lime",
       "count": 4,
-      "trend": "up",
-      "delta": 1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "vs. Bolt",
       "count": 1,
-      "trend": "up",
-      "delta": 1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "vs. Dott",
@@ -458,7 +470,7 @@
     },
     {
       "label": "Google Play",
-      "count": 17
+      "count": 18
     },
     {
       "label": "Reddit",
