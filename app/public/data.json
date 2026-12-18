@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T12:41:14.711Z",
-  "checkedLabel": "17 Dec 2026",
+  "generatedAt": "2026-12-18T12:17:54.251Z",
+  "checkedLabel": "18 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
@@ -20,7 +20,7 @@
       "id": "googleplay-15cc70c4-78c5-410c-bc79-a34b8f1d4629",
       "source": "Google Play",
       "market": "GB",
-      "date": "Recent",
+      "date": "15 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“Now that we're into winter and the days are darker voi has been disapproving all of my parking photos as \"incorrect parking\" or \"photo quality too low\", if you require well lit photos then dont let us use the bikes after dark. Users shouldn't be penalised for continuing to give you business over the winter when voi bi…”",
       "themes": [
@@ -29,22 +29,10 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=15cc70c4-78c5-410c-bc79-a34b8f1d4629"
     },
     {
-      "id": "news-16wz9h3",
-      "source": "News",
-      "market": "VISION mobility",
-      "date": "Recent",
-      "sentiment": "Mixed",
-      "quote": "“HPP Ranking 2026: Voi takes the top spot in e-scooter sharing for the first time - VISION mobility”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSGZZLVlMbVdOTWQyVFNxdWNqOFdBWjJlZ3djSnB6Yk1FZHotSjVrcXhPR2FLWHhuMjJVX1BjVVh0X2VvYlZBNXJhNGZBc1BkUmlidGdlMWI2cFRHeUZCcU1BUERrMG44MF9Ec25Mcl9WZ0dGMDB3bnBSclUwdDJoVU10MDh5T2NNNUxLWGRsY1d1eGJQQi0zY05qcXU5R3FLYzJDZjJtWmhRNWZqS1NxdGdDb0hPZzFxN1ZmZktwOFM2Yjky?oc=5"
-    },
-    {
       "id": "googleplay-f9fdfab7-580f-4953-9fcc-f211ecb78cc4",
       "source": "Google Play",
       "market": "GB",
-      "date": "Recent",
+      "date": "14 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“L'application est très bien. Par contre, force la localisation, sponsor Google et des prix exorbitants pour l'utilisation des vélos.”",
       "themes": [
@@ -113,16 +101,28 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=bc461a58-14b6-4e0f-bcf2-872897fab57b"
     },
     {
-      "id": "news-1ik4hdo",
+      "id": "news-ygi4u8",
       "source": "News",
-      "market": "Zag Daily",
-      "date": "8 Dec 2026",
+      "market": "VISION mobility",
+      "date": "9 Dec 2026",
       "sentiment": "Mixed",
-      "quote": "“Voi-commissioned study values its UK shared mobility services at £224m - Zag Daily”",
+      "quote": "“Voi statistics on e-scooters & e-bikes: Berlin has the most rides, Frankfurt leads per capita. - VISION mobility”",
       "themes": [
         "General feedback"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1JNMm9IZXhXOEdJRVl3YXAyenlLcG1iNFMtUURUUnhoTlJTZmw4Zjl1RmN3Y2Z2MjdIRkZSXzdpNkE1RFRhXzhVQnQxTXpPNlN0VnF3ejlPdHpsdDNwM3l1WVVYZENIMUFwRVBuamlWYUFubklKcDNFUjlFODNJeVphZW9ncnp2dDNHYWg4WFVfRkVMMFMweXZnRWV1Vlc5R05IVjVxR0k?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlI1NTNGY19IV0FqUS1sOGVobml2Y01uMDZGdDVkcjd4aGdRUUdaRHhFWXpvQVdMM0h5ak9SbGhLcEEyOG43c0lxUUJaLVJLYncwdTV6TWVMZ0RHVTN3cjdoSmxwWlZhQmFrOEQ1QVFBdC1PazNxSl81RHE1TllBdU1xLXFzS2tqSFNYWjZJS3hDNE5LaXpobHNVa0ZCa3RHcy15dWVlX2pGNDZNMDdrUkp3QUk4TVZTS2cySzZKbHlqZTIxWnJuTVVyUHd0SlQwVlE?oc=5"
+    },
+    {
+      "id": "news-qr7lel",
+      "source": "News",
+      "market": "AOL.ca",
+      "date": "8 Dec 2026",
+      "sentiment": "Mixed",
+      "quote": "“South London council hits Lime, Forest and Voi with £500k bill over dumped e-bikes - AOL.ca”",
+      "themes": [
+        "vs. Lime"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wbWxhTjVJeElYMldZVVdPZEItbElnTU1iRWJDYWI1SU5zYUtjSkwydWlPMUxxSEVRT0FGMGxrN0F5WEJ2cnJJTk1BRnNlZGF2SVNxd2JNNmt6M01VUG1zUmhDeHZuakRZOTZsaTA4TEZlbnJ2RGh5ZDVOUnpkdw?oc=5"
     },
     {
       "id": "googleplay-4ecc946a-a286-413a-a888-7adda85d069c",
@@ -342,55 +342,31 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=1e39b039-b8f4-4c60-8798-d3590790d0c2"
-    },
-    {
-      "id": "googleplay-662ba55f-eae9-4263-9b02-6ac774d494fa",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "18 Nov 2026",
-      "sentiment": "Positive",
-      "quote": "“easy to use bikes, good pricing structure”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=662ba55f-eae9-4263-9b02-6ac774d494fa"
-    },
-    {
-      "id": "googleplay-3065de1d-6e36-4615-bcc5-c9d7e708a1d1",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "17 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“my scooter wouldn't start and I had to spark for long time.”",
-      "themes": [
-        "Broken vehicles"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=3065de1d-6e36-4615-bcc5-c9d7e708a1d1"
     }
   ],
   "sentimentSummary": {
     "negative": 3,
-    "mixed": 23,
-    "positive": 4
+    "mixed": 22,
+    "positive": 3
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 23,
+      "count": 21,
       "trend": "down",
-      "delta": -4
+      "delta": -2
     },
     {
       "label": "vs. Lime",
-      "count": 3,
-      "trend": "down",
-      "delta": -1
+      "count": 4,
+      "trend": "up",
+      "delta": 1
     },
     {
       "label": "Billing",
       "count": 1,
-      "trend": "up",
-      "delta": 1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "vs. Bolt",
@@ -422,7 +398,7 @@
     },
     {
       "label": "Google Play",
-      "count": 19
+      "count": 17
     },
     {
       "label": "Reddit",
