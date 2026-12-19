@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-18T12:17:54.251Z",
-  "checkedLabel": "18 Dec 2026",
+  "generatedAt": "2026-12-19T11:43:31.759Z",
+  "checkedLabel": "19 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
     {
-      "id": "googleplay-6551f835-92d2-4aed-a363-49b1b27b2fe6",
+      "id": "googleplay-cb367055-f364-4c31-837d-afd94003559e",
       "source": "Google Play",
       "market": "GB",
       "date": "Recent",
+      "sentiment": "Negative",
+      "quote": "“The app has serious issues with ending rides. Despite parking properly, taking the required photo and ending my ride, I sometimes reopen the app to find the ride still ongoing and charging me. Other rides are marked as \"Vehicle abandoned\" or \"No picture\", despite following every required step. This has happened countl…”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=cb367055-f364-4c31-837d-afd94003559e"
+    },
+    {
+      "id": "googleplay-6551f835-92d2-4aed-a363-49b1b27b2fe6",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "16 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“take 5 minutes ride. then go 10 minute away to park the cycle. they wont let you end the ride. so keep getting charged.”",
       "themes": [
@@ -306,61 +318,25 @@
         "vs. Lime"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=540de622-518d-492c-ad1a-c72984ce768e"
-    },
-    {
-      "id": "news-1tr7mgq",
-      "source": "News",
-      "market": "Oxford Mail",
-      "date": "19 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Oxford riders still pay more than Londoners despite Voi price cuts - Oxford Mail”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWRSVTA4SEN0a0lPU05qUzVHRVpQb3VIc2VodjFPcWNWVl92eWl3VWloUW5xaDVneUItWDJWajkxNkxFNEoyY1FNc2NKMFc3TVYwYTZla21fMHY3MjJfTnZRQ0tnOWI2UlpGTTlnSW5WYmZ6bU12OXZiQzV2UWdsSTcxZzdndWtuU0Y2NUxEci1SYjBJ?oc=5"
-    },
-    {
-      "id": "googleplay-89baa21f-c574-4ec1-8a46-d8371f0b9c75",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "18 Nov 2026",
-      "sentiment": "Negative",
-      "quote": "“if get a good bike its good, but can get one that refuses to go above 11moh until ride nearly over, milking it using up your minutes. then there is the problem of parking, this one full, go to next, this one full, go to next, then you need a bike home as ages away but can't as know parking full”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=89baa21f-c574-4ec1-8a46-d8371f0b9c75"
-    },
-    {
-      "id": "googleplay-1e39b039-b8f4-4c60-8798-d3590790d0c2",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "18 Nov 2026",
-      "sentiment": "Negative",
-      "quote": "“Worst coverage in London! do not use this service, use the other competitors for a better experience.”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=1e39b039-b8f4-4c60-8798-d3590790d0c2"
     }
   ],
   "sentimentSummary": {
-    "negative": 3,
-    "mixed": 22,
+    "negative": 2,
+    "mixed": 21,
     "positive": 3
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 21,
+      "count": 19,
       "trend": "down",
       "delta": -2
     },
     {
       "label": "vs. Lime",
       "count": 4,
-      "trend": "up",
-      "delta": 1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "Billing",
@@ -398,7 +374,7 @@
     },
     {
       "label": "Google Play",
-      "count": 17
+      "count": 16
     },
     {
       "label": "Reddit",
@@ -406,7 +382,7 @@
     },
     {
       "label": "News",
-      "count": 10
+      "count": 9
     },
     {
       "label": "X",
