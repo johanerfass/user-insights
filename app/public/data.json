@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T11:43:31.759Z",
-  "checkedLabel": "19 Dec 2026",
+  "generatedAt": "2026-12-20T11:51:17.676Z",
+  "checkedLabel": "20 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
@@ -39,6 +39,18 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=15cc70c4-78c5-410c-bc79-a34b8f1d4629"
+    },
+    {
+      "id": "news-1wrdi4k",
+      "source": "News",
+      "market": "VISION mobility",
+      "date": "15 Dec 2026",
+      "sentiment": "Mixed",
+      "quote": "“HPP-Ranking 2026: Voi übernimmt erstmals die Spitze im E-Scooter-Sharing - VISION mobility”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNckZ6RWVHd2RZTXN4ZjJkR2NmWGZ1bVUzaEZwTGdyY0RZNVdzV2wtcTV6NG93VGt0VGRpNDBNNHRXRC1RMGt6MXdxODhhZnpFSm82Y1FaQndQdGxISzBGYkt3U3NKeEJjeXU2Yzg2Wldoc1JscDdtak5EYjY2VGVSTmdGdXp1OThEd1BsRkkzSm8zc2FRMVcwSXp5Vm9EUnNqa1lVb3hWZVc5WEpxOWdLRGx0cS1iZTA?oc=5"
     },
     {
       "id": "googleplay-f9fdfab7-580f-4953-9fcc-f211ecb78cc4",
@@ -125,16 +137,16 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlI1NTNGY19IV0FqUS1sOGVobml2Y01uMDZGdDVkcjd4aGdRUUdaRHhFWXpvQVdMM0h5ak9SbGhLcEEyOG43c0lxUUJaLVJLYncwdTV6TWVMZ0RHVTN3cjdoSmxwWlZhQmFrOEQ1QVFBdC1PazNxSl81RHE1TllBdU1xLXFzS2tqSFNYWjZJS3hDNE5LaXpobHNVa0ZCa3RHcy15dWVlX2pGNDZNMDdrUkp3QUk4TVZTS2cySzZKbHlqZTIxWnJuTVVyUHd0SlQwVlE?oc=5"
     },
     {
-      "id": "news-qr7lel",
+      "id": "news-1ik4hdo",
       "source": "News",
-      "market": "AOL.ca",
+      "market": "Zag Daily",
       "date": "8 Dec 2026",
       "sentiment": "Mixed",
-      "quote": "“South London council hits Lime, Forest and Voi with £500k bill over dumped e-bikes - AOL.ca”",
+      "quote": "“Voi-commissioned study values its UK shared mobility services at £224m - Zag Daily”",
       "themes": [
-        "vs. Lime"
+        "General feedback"
       ],
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wbWxhTjVJeElYMldZVVdPZEItbElnTU1iRWJDYWI1SU5zYUtjSkwydWlPMUxxSEVRT0FGMGxrN0F5WEJ2cnJJTk1BRnNlZGF2SVNxd2JNNmt6M01VUG1zUmhDeHZuakRZOTZsaTA4TEZlbnJ2RGh5ZDVOUnpkdw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1JNMm9IZXhXOEdJRVl3YXAyenlLcG1iNFMtUURUUnhoTlJTZmw4Zjl1RmN3Y2Z2MjdIRkZSXzdpNkE1RFRhXzhVQnQxTXpPNlN0VnF3ejlPdHpsdDNwM3l1WVVYZENIMUFwRVBuamlWYUFubklKcDNFUjlFODNJeVphZW9ncnp2dDNHYWg4WFVfRkVMMFMweXZnRWV1Vlc5R05IVjVxR0k?oc=5"
     },
     {
       "id": "googleplay-4ecc946a-a286-413a-a888-7adda85d069c",
@@ -306,18 +318,6 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=1b7b1b1f-340a-4eb3-92f8-a6c0996835a3"
-    },
-    {
-      "id": "googleplay-540de622-518d-492c-ad1a-c72984ce768e",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "20 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Cheaper than Lime! More fun”",
-      "themes": [
-        "vs. Lime"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=540de622-518d-492c-ad1a-c72984ce768e"
     }
   ],
   "sentimentSummary": {
@@ -328,15 +328,15 @@
   "themes": [
     {
       "label": "General feedback",
-      "count": 19,
-      "trend": "down",
-      "delta": -2
+      "count": 21,
+      "trend": "up",
+      "delta": 2
     },
     {
       "label": "vs. Lime",
-      "count": 4,
-      "trend": "flat",
-      "delta": 0
+      "count": 2,
+      "trend": "down",
+      "delta": -2
     },
     {
       "label": "Billing",
@@ -374,7 +374,7 @@
     },
     {
       "label": "Google Play",
-      "count": 16
+      "count": 15
     },
     {
       "label": "Reddit",
@@ -382,7 +382,7 @@
     },
     {
       "label": "News",
-      "count": 9
+      "count": 10
     },
     {
       "label": "X",
