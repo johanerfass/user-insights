@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-21T14:41:26.469Z",
-  "checkedLabel": "21 Dec 2026",
+  "generatedAt": "2026-12-22T13:44:09.893Z",
+  "checkedLabel": "22 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
+    {
+      "id": "googleplay-ad865104-24f6-473c-966e-72dcf7ec1d9f",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Once I didn't need to use the escooters anymore, I removed my card from my user account and despite that they're still charging me a monthly plan, that's stealing. Doesn't allow you to check plans and prices remotely (for other locations).”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=ad865104-24f6-473c-966e-72dcf7ec1d9f"
+    },
     {
       "id": "googleplay-cb367055-f364-4c31-837d-afd94003559e",
       "source": "Google Play",
@@ -185,6 +197,19 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=087f324e-43cc-4a75-a3b9-1a9b07e615e3"
     },
     {
+      "id": "news-1ddwyls",
+      "source": "News",
+      "market": "Bike Europe",
+      "date": "4 Dec 2026",
+      "sentiment": "Mixed",
+      "quote": "“Düsseldorf requires 15% pedelecs in Lime, Bolt and Voi fleets - Bike Europe”",
+      "themes": [
+        "vs. Lime",
+        "vs. Bolt"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZUs5aFdoMHpUZUFZa0FNeTNNZTF5ZWRYOWdtODF5U2VQSG9hdmZod21rLUJZbGtGdUVjZ0syUGl1SnF3QW9mSmFxV2lPaVRIOWU2X1NCUzhRYjBLUFE3X2x6Q0dWSEc1ZkFuNVpVSmtJb3ZkRFhaMGhfM1NLY1hScW42ZTdmTDJGWW5uSDJOZl8wTTQ?oc=5"
+    },
+    {
       "id": "googleplay-0a0ef120-a44b-4fb9-ac53-3c93959d46c1",
       "source": "Google Play",
       "market": "GB",
@@ -195,18 +220,6 @@
         "vs. Lime"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=0a0ef120-a44b-4fb9-ac53-3c93959d46c1"
-    },
-    {
-      "id": "news-1us7j9e",
-      "source": "News",
-      "market": "Edinburgh News",
-      "date": "28 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Disabled people could benefit from e-scooters, say cycle hire operators Voi - Edinburgh News”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWmgxN3hpYnpmR2w5cGVTNi1WLUZqRVAxdzZfdU9RUmw3TzJWMVlQRllGT05ObnhpMS15LVdXcG5QTno5RzdONk81UDhrZjV2SEdJanQ1RlR4UDJvTWZfU29Mc2RsYjZFODlfS1NrVXNXdm9nYTFkZDk3WHRjeVFhanljOFczZ2JzRDhYWmVtODByM3o0M0dxSll0SWg0c1QxVExaSFAzblJOVXZac29tWm1WLUg1SWlzWE1Bdk5RQ1NZNjRudjlYMUZwNGlzdHBYYXRSeFNVM0VlUQ?oc=5"
     },
     {
       "id": "googleplay-9adb1d42-6daf-4a34-b56f-cfa70eea46fb",
@@ -293,47 +306,34 @@
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcGZfLVREU3BUTDJNTG5QRXBHVmgzRUtYOUx1azViVmNma1J3R1R1M002a0NSU2xEdWY1REN5UW9ZQ3pFOWVNWlFlR0t5UnZjMkF2WXdwUW9ibzQ5bGRWZFdTVFBvWkx4cDE1eWxVWVhHM3d2Rmd3QXB3ZDZDTnZLc3ZfaUJGclhiSEE0NkpuYjZnaUduY0FYZkhuYXZ3UUtyN0NKak95Y3dXYW5aazVFbDdKa1VZSkdVWXVDRUl1YUJjMnhFZXlhMjJsSXNOOGlJZVBnUWRFR0pFbkRmcWRwOHd6cDBXeUtDNE1HUGVhLXR6d9IBjgJBVV95cUxOUnAzSDc0ZV9NQ3lERXk3ZUZrX0F3d21vcGZzWjZ0cF9MYnJjempkZjZybjRwWWtKdU1hVW5tX2FUd0FEU2xNQzl6Q2gzMEFKT1lBU3RRQk9yUjE1UE1vYlpMODF3U1lMbkROYWlMd1lIbE9hbTlJTjF4RjRrZHJ1a1R3M0ZXX0g1dDJjc3RZZHNTYzBkNGd5TkFLaGNrRUJLOHJTeHpmR01qUk13QWNISy1heUNHNXhuVzRXUWZ1eGoyYkROa1NSelBzemxzREJmUGhSTC00bk5FWjdqdXdHYmpVYVRLdGw2VTZnbF9ZaVhpdGF6RVZTSXpvMEh5UjVSOGVCLUxDcS01RHV2RWc?oc=5"
-    },
-    {
-      "id": "googleplay-b9a23524-1efc-4ee6-8c6c-85a1ab013575",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "22 Nov 2026",
-      "sentiment": "Positive",
-      "quote": "“Rode with Voi a couple of times, good experience - nice bike quality and easier to navigate. However It would be useful to have a map filter that hides all vehicle icons and shows only parking zones/parking spots. When planning where to end a ride, the vehicle icons make the map cluttered and harder to read but apart…”",
-      "themes": [
-        "Parking data",
-        "Street clutter"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=b9a23524-1efc-4ee6-8c6c-85a1ab013575"
     }
   ],
   "sentimentSummary": {
     "negative": 2,
-    "mixed": 20,
-    "positive": 3
+    "mixed": 21,
+    "positive": 2
   },
   "themes": [
     {
       "label": "General feedback",
       "count": 20,
-      "trend": "down",
-      "delta": -1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "vs. Lime",
-      "count": 2,
-      "trend": "flat",
-      "delta": 0
-    },
-    {
-      "label": "Billing",
-      "count": 1,
-      "trend": "flat",
-      "delta": 0
+      "count": 3,
+      "trend": "up",
+      "delta": 1
     },
     {
       "label": "vs. Bolt",
+      "count": 2,
+      "trend": "up",
+      "delta": 1
+    },
+    {
+      "label": "Billing",
       "count": 1,
       "trend": "flat",
       "delta": 0
