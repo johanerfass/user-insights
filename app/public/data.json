@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T13:44:09.893Z",
-  "checkedLabel": "22 Dec 2026",
+  "generatedAt": "2026-12-23T13:25:29.654Z",
+  "checkedLabel": "23 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
@@ -294,43 +294,31 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=73584132-18a1-405f-b233-4e7bc786418c"
-    },
-    {
-      "id": "news-19ar3zg",
-      "source": "News",
-      "market": "HAZ",
-      "date": "23 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“„Anfangs herrschte wilder Westen“: Voi-Chefin Ina Wicker begrüßt Begrenzung von E-Scootern in Hannover - HAZ”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcGZfLVREU3BUTDJNTG5QRXBHVmgzRUtYOUx1azViVmNma1J3R1R1M002a0NSU2xEdWY1REN5UW9ZQ3pFOWVNWlFlR0t5UnZjMkF2WXdwUW9ibzQ5bGRWZFdTVFBvWkx4cDE1eWxVWVhHM3d2Rmd3QXB3ZDZDTnZLc3ZfaUJGclhiSEE0NkpuYjZnaUduY0FYZkhuYXZ3UUtyN0NKak95Y3dXYW5aazVFbDdKa1VZSkdVWXVDRUl1YUJjMnhFZXlhMjJsSXNOOGlJZVBnUWRFR0pFbkRmcWRwOHd6cDBXeUtDNE1HUGVhLXR6d9IBjgJBVV95cUxOUnAzSDc0ZV9NQ3lERXk3ZUZrX0F3d21vcGZzWjZ0cF9MYnJjempkZjZybjRwWWtKdU1hVW5tX2FUd0FEU2xNQzl6Q2gzMEFKT1lBU3RRQk9yUjE1UE1vYlpMODF3U1lMbkROYWlMd1lIbE9hbTlJTjF4RjRrZHJ1a1R3M0ZXX0g1dDJjc3RZZHNTYzBkNGd5TkFLaGNrRUJLOHJTeHpmR01qUk13QWNISy1heUNHNXhuVzRXUWZ1eGoyYkROa1NSelBzemxzREJmUGhSTC00bk5FWjdqdXdHYmpVYVRLdGw2VTZnbF9ZaVhpdGF6RVZTSXpvMEh5UjVSOGVCLUxDcS01RHV2RWc?oc=5"
     }
   ],
   "sentimentSummary": {
     "negative": 2,
-    "mixed": 21,
+    "mixed": 20,
     "positive": 2
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 20,
-      "trend": "flat",
-      "delta": 0
+      "count": 19,
+      "trend": "down",
+      "delta": -1
     },
     {
       "label": "vs. Lime",
       "count": 3,
-      "trend": "up",
-      "delta": 1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "vs. Bolt",
       "count": 2,
-      "trend": "up",
-      "delta": 1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "Billing",
@@ -370,7 +358,7 @@
     },
     {
       "label": "News",
-      "count": 10
+      "count": 9
     },
     {
       "label": "X",
