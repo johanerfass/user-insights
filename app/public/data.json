@@ -1,14 +1,38 @@
 {
-  "generatedAt": "2026-12-23T13:25:29.654Z",
-  "checkedLabel": "23 Dec 2026",
+  "generatedAt": "2026-12-24T13:32:27.465Z",
+  "checkedLabel": "24 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
     {
-      "id": "googleplay-ad865104-24f6-473c-966e-72dcf7ec1d9f",
+      "id": "news-1w7s1xl",
+      "source": "News",
+      "market": "Echo Online",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“E-Scooter-Ausschreibung in Darmstadt: Voi macht wieder mit – wer noch? - Echo Online”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWGtuRmpUTnZxZjU4RFVGNWUyLXBDTkFaYmFOY0F0cnFGTzJZbm9UR3NoZzVUS2VWOFF1RnZLLVdOYnB3MXpJUnBuZVVMOGZHRjEtYnlFNXlobHNqVnhZdm5PVHh2SFpPR1ppazNaZUxjdXpnQzZQSnBOOTMtd0tRa3NtVGt4QmlvdlI0Q3cwUzBpUUIyWXZBSkZvMWZPelY1N0hLMnVnZkY4Zw?oc=5"
+    },
+    {
+      "id": "googleplay-66582942-3dc0-4c5f-a9e6-b014c595bf21",
       "source": "Google Play",
       "market": "GB",
       "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“direct us to the parking area”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=66582942-3dc0-4c5f-a9e6-b014c595bf21"
+    },
+    {
+      "id": "googleplay-ad865104-24f6-473c-966e-72dcf7ec1d9f",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "21 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“Once I didn't need to use the escooters anymore, I removed my card from my user account and despite that they're still charging me a monthly plan, that's stealing. Doesn't allow you to check plans and prices remotely (for other locations).”",
       "themes": [
@@ -269,31 +293,6 @@
         "vs. Bolt"
       ],
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3FOaTZ3cmlUM0NTaFZyb3prRmdaT0V5bVp6RVFGSzI5QTZ0ZUI5T0lqTElmaUdKS0JTRzAyMkUxMjJxYUN6LW9PM3htVnNNLUlGWTc2MUw5SHN6cjd5Uk9TMHVLNDl2bFdXYkNGczBGNi16WUlCcDlCX0NBbnI5b2FuYng5MUphOVF5OVNuc0JBZ1VWNkU1dF9tR1hCZS13WkFXTVJRc3NfQQ?oc=5"
-    },
-    {
-      "id": "news-1wsault",
-      "source": "News",
-      "market": "Future Transport-News",
-      "date": "24 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi, Dott and Ryde: Helsinki's Proposed Evening Speed Limit Would Punish Responsible Users without Making Streets Safer - Future Transport-News”",
-      "themes": [
-        "vs. Dott",
-        "Slow zones"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTm5IM2h0azRmRllLOVB2XzRpeUZna21ja0lRTWJGRE1Jb3Z1cHoxaFBXSUdQQ0tIc0RZOWdJTnN3WFljRmktbW9JT3djamZPYWpvMVJ2WTloaVZxUjd2aC16RkRhcHpUemFmRjRMTUl5d196YXFibGN6eEFZT05NR2NoMGg1TWhyeGhlSXJqMFBLRS02Z0JzNHU0ZkdjenlNUHA0eU1wY3VhR2FpdVc4NnpUSHZzdkFqTU5LUHBnalh5NmFiSjFtLVZURDI5OHp6WExoVWE4U0xNQmFKaXJuWGpGLTU?oc=5"
-    },
-    {
-      "id": "googleplay-73584132-18a1-405f-b233-4e7bc786418c",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "23 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“All of sudden your company changed the parking zones, I used to park the bike near my workplace now I can't park my bike there and not even in 1km near by. That's ridiculous”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=73584132-18a1-405f-b233-4e7bc786418c"
     }
   ],
   "sentimentSummary": {
@@ -304,9 +303,9 @@
   "themes": [
     {
       "label": "General feedback",
-      "count": 19,
-      "trend": "down",
-      "delta": -1
+      "count": 20,
+      "trend": "up",
+      "delta": 1
     },
     {
       "label": "vs. Lime",
@@ -322,18 +321,6 @@
     },
     {
       "label": "Billing",
-      "count": 1,
-      "trend": "flat",
-      "delta": 0
-    },
-    {
-      "label": "vs. Dott",
-      "count": 1,
-      "trend": "flat",
-      "delta": 0
-    },
-    {
-      "label": "Slow zones",
       "count": 1,
       "trend": "flat",
       "delta": 0
