@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T13:32:27.465Z",
-  "checkedLabel": "24 Dec 2026",
+  "generatedAt": "2026-12-25T13:23:18.000Z",
+  "checkedLabel": "25 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
@@ -149,24 +149,12 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=bc461a58-14b6-4e0f-bcf2-872897fab57b"
     },
     {
-      "id": "news-ygi4u8",
-      "source": "News",
-      "market": "VISION mobility",
-      "date": "9 Dec 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi statistics on e-scooters & e-bikes: Berlin has the most rides, Frankfurt leads per capita. - VISION mobility”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlI1NTNGY19IV0FqUS1sOGVobml2Y01uMDZGdDVkcjd4aGdRUUdaRHhFWXpvQVdMM0h5ak9SbGhLcEEyOG43c0lxUUJaLVJLYncwdTV6TWVMZ0RHVTN3cjdoSmxwWlZhQmFrOEQ1QVFBdC1PazNxSl81RHE1TllBdU1xLXFzS2tqSFNYWjZJS3hDNE5LaXpobHNVa0ZCa3RHcy15dWVlX2pGNDZNMDdrUkp3QUk4TVZTS2cySzZKbHlqZTIxWnJuTVVyUHd0SlQwVlE?oc=5"
-    },
-    {
       "id": "news-tcaof5",
       "source": "News",
-      "market": "VISION mobility",
+      "market": "vision-mobility.de",
       "date": "9 Dec 2026",
       "sentiment": "Mixed",
-      "quote": "“Voi-Statistik zu E-Scooter & E-Bikes: Berlin fährt am meisten, Frankfurt liegt pro Kopf vorn - VISION mobility”",
+      "quote": "“Voi-Statistik zu E-Scooter & E-Bikes: Berlin fährt am meisten, Frankfurt liegt pro Kopf vorn - vision-mobility.de”",
       "themes": [
         "General feedback"
       ],
@@ -297,15 +285,15 @@
   ],
   "sentimentSummary": {
     "negative": 2,
-    "mixed": 20,
+    "mixed": 19,
     "positive": 2
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 20,
-      "trend": "up",
-      "delta": 1
+      "count": 19,
+      "trend": "down",
+      "delta": -1
     },
     {
       "label": "vs. Lime",
@@ -345,7 +333,7 @@
     },
     {
       "label": "News",
-      "count": 9
+      "count": 8
     },
     {
       "label": "X",
