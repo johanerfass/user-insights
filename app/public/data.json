@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T13:23:18.000Z",
-  "checkedLabel": "25 Dec 2026",
+  "generatedAt": "2026-12-26T12:42:03.435Z",
+  "checkedLabel": "26 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
@@ -20,7 +20,7 @@
       "id": "googleplay-66582942-3dc0-4c5f-a9e6-b014c595bf21",
       "source": "Google Play",
       "market": "GB",
-      "date": "Recent",
+      "date": "22 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“direct us to the parking area”",
       "themes": [
@@ -173,6 +173,18 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1JNMm9IZXhXOEdJRVl3YXAyenlLcG1iNFMtUURUUnhoTlJTZmw4Zjl1RmN3Y2Z2MjdIRkZSXzdpNkE1RFRhXzhVQnQxTXpPNlN0VnF3ejlPdHpsdDNwM3l1WVVYZENIMUFwRVBuamlWYUFubklKcDNFUjlFODNJeVphZW9ncnp2dDNHYWg4WFVfRkVMMFMweXZnRWV1Vlc5R05IVjVxR0k?oc=5"
     },
     {
+      "id": "news-1xi9z0x",
+      "source": "News",
+      "market": "AOL.com",
+      "date": "8 Dec 2026",
+      "sentiment": "Mixed",
+      "quote": "“South London council hits Lime, Forest and Voi with £500k bill over dumped e-bikes - AOL.com”",
+      "themes": [
+        "vs. Lime"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyNVVHMHN3MVBsS3NyZnJPRWtEN1NhdHA4bDk1QXNZa2hNZ01xcDNYX0RRRHFnODVHMUh0RFhnRnVBNTVNanh1d1RScGdjYmYxUy1vNzVGNEpIbk9RRnROM25UV1NLeDJON3A4SXNPNWFQNmhQVEtGUU15R3BQNmM?oc=5"
+    },
+    {
       "id": "googleplay-4ecc946a-a286-413a-a888-7adda85d069c",
       "source": "Google Play",
       "market": "GB",
@@ -207,19 +219,6 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=087f324e-43cc-4a75-a3b9-1a9b07e615e3"
-    },
-    {
-      "id": "news-1ddwyls",
-      "source": "News",
-      "market": "Bike Europe",
-      "date": "4 Dec 2026",
-      "sentiment": "Mixed",
-      "quote": "“Düsseldorf requires 15% pedelecs in Lime, Bolt and Voi fleets - Bike Europe”",
-      "themes": [
-        "vs. Lime",
-        "vs. Bolt"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZUs5aFdoMHpUZUFZa0FNeTNNZTF5ZWRYOWdtODF5U2VQSG9hdmZod21rLUJZbGtGdUVjZ0syUGl1SnF3QW9mSmFxV2lPaVRIOWU2X1NCUzhRYjBLUFE3X2x6Q0dWSEc1ZkFuNVpVSmtJb3ZkRFhaMGhfM1NLY1hScW42ZTdmTDJGWW5uSDJOZl8wTTQ?oc=5"
     },
     {
       "id": "googleplay-0a0ef120-a44b-4fb9-ac53-3c93959d46c1",
@@ -292,8 +291,8 @@
     {
       "label": "General feedback",
       "count": 19,
-      "trend": "down",
-      "delta": -1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "vs. Lime",
@@ -302,16 +301,16 @@
       "delta": 0
     },
     {
-      "label": "vs. Bolt",
-      "count": 2,
-      "trend": "flat",
-      "delta": 0
-    },
-    {
       "label": "Billing",
       "count": 1,
       "trend": "flat",
       "delta": 0
+    },
+    {
+      "label": "vs. Bolt",
+      "count": 1,
+      "trend": "down",
+      "delta": -1
     }
   ],
   "sources": [
