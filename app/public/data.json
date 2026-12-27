@@ -1,20 +1,44 @@
 {
-  "generatedAt": "2026-12-26T12:42:03.435Z",
-  "checkedLabel": "26 Dec 2026",
+  "generatedAt": "2026-12-27T12:53:56.175Z",
+  "checkedLabel": "27 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
     {
-      "id": "news-1w7s1xl",
+      "id": "news-1m20y6z",
       "source": "News",
-      "market": "Echo Online",
+      "market": "www.velodisco.com",
       "date": "Recent",
       "sentiment": "Mixed",
-      "quote": "“E-Scooter-Ausschreibung in Darmstadt: Voi macht wieder mit – wer noch? - Echo Online”",
+      "quote": "“Voi in the UK: nearly 33 million miles in 2026, more than double 2025 - www.velodisco.com”",
       "themes": [
         "General feedback"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWGtuRmpUTnZxZjU4RFVGNWUyLXBDTkFaYmFOY0F0cnFGTzJZbm9UR3NoZzVUS2VWOFF1RnZLLVdOYnB3MXpJUnBuZVVMOGZHRjEtYnlFNXlobHNqVnhZdm5PVHh2SFpPR1ppazNaZUxjdXpnQzZQSnBOOTMtd0tRa3NtVGt4QmlvdlI0Q3cwUzBpUUIyWXZBSkZvMWZPelY1N0hLMnVnZkY4Zw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94SHV1RVBKU1U3QXNSQUExRlhSSkRzb2k3cXhLRzJHX0dQNzY4UFo2UFQxWUZiR3JJNzNvSXlKZGFLaE9FaWplTHBDMnlYd0ZCbmdaWV9ocklJVloxa0lkMnU5X0t0c1hGRlE?oc=5"
+    },
+    {
+      "id": "googleplay-276d9dc2-6232-4ef0-8a29-b421edf57d60",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "Recent",
+      "sentiment": "Negative",
+      "quote": "“useless bike need to go miles away from home to park the bike and says oh take it back from wherw you pick it waste of time and money and at the same time i could reach home properly imagine on night shift where no bus there and this cycle app scams your money time sleep energy. 💀🫥”",
+      "themes": [
+        "Trust"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=276d9dc2-6232-4ef0-8a29-b421edf57d60"
+    },
+    {
+      "id": "googleplay-6e312a60-717f-4f58-b450-e7373d0b299f",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "Recent",
+      "sentiment": "Positive",
+      "quote": "“Limited and unfriendly. Hard to find authorised parking spots and can't add credit mid ride.”",
+      "themes": [
+        "Parking data"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=6e312a60-717f-4f58-b450-e7373d0b299f"
     },
     {
       "id": "googleplay-66582942-3dc0-4c5f-a9e6-b014c595bf21",
@@ -173,18 +197,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1JNMm9IZXhXOEdJRVl3YXAyenlLcG1iNFMtUURUUnhoTlJTZmw4Zjl1RmN3Y2Z2MjdIRkZSXzdpNkE1RFRhXzhVQnQxTXpPNlN0VnF3ejlPdHpsdDNwM3l1WVVYZENIMUFwRVBuamlWYUFubklKcDNFUjlFODNJeVphZW9ncnp2dDNHYWg4WFVfRkVMMFMweXZnRWV1Vlc5R05IVjVxR0k?oc=5"
     },
     {
-      "id": "news-1xi9z0x",
-      "source": "News",
-      "market": "AOL.com",
-      "date": "8 Dec 2026",
-      "sentiment": "Mixed",
-      "quote": "“South London council hits Lime, Forest and Voi with £500k bill over dumped e-bikes - AOL.com”",
-      "themes": [
-        "vs. Lime"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyNVVHMHN3MVBsS3NyZnJPRWtEN1NhdHA4bDk1QXNZa2hNZ01xcDNYX0RRRHFnODVHMUh0RFhnRnVBNTVNanh1d1RScGdjYmYxUy1vNzVGNEpIbk9RRnROM25UV1NLeDJON3A4SXNPNWFQNmhQVEtGUU15R3BQNmM?oc=5"
-    },
-    {
       "id": "googleplay-4ecc946a-a286-413a-a888-7adda85d069c",
       "source": "Google Play",
       "market": "GB",
@@ -243,62 +255,31 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=9adb1d42-6daf-4a34-b56f-cfa70eea46fb"
-    },
-    {
-      "id": "googleplay-d1039da3-b0d0-430a-beb3-55d0e23d88c3",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "27 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Horrible app. Parking takes ages to find and also it restricts you going someplace. Stupidest app invented and I hope this evil company suffers.”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=d1039da3-b0d0-430a-beb3-55d0e23d88c3"
-    },
-    {
-      "id": "news-jjkn07",
-      "source": "News",
-      "market": "Oxford Mail",
-      "date": "27 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Voi e-scooters and e-bikes set for expansion across Oxfordshire - Oxford Mail”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHZUSkx1X3R5eTlvQmV6RTZRUzlhWkhFZ3lxdzdIRHM0WkxJX1d1SWZaSzA5bm8zTXlqWGU3Z3lhOHVGQlhTWWdGZm1aNHAzUFRRdE1qS2l5WW45bVZIb0hnRmtIYnhsLTVlRFpwQmVIUTRoUW5WNnhtX25WNjFJUzF3RGVwTEM1cG1LcmVUYUlwdmRILTlJ?oc=5"
-    },
-    {
-      "id": "news-1uwtkmy",
-      "source": "News",
-      "market": "Zag Daily",
-      "date": "27 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“Düsseldorf renews shared micromobility contracts for Lime, Bolt and Voi - Zag Daily”",
-      "themes": [
-        "vs. Lime",
-        "vs. Bolt"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3FOaTZ3cmlUM0NTaFZyb3prRmdaT0V5bVp6RVFGSzI5QTZ0ZUI5T0lqTElmaUdKS0JTRzAyMkUxMjJxYUN6LW9PM3htVnNNLUlGWTc2MUw5SHN6cjd5Uk9TMHVLNDl2bFdXYkNGczBGNi16WUlCcDlCX0NBbnI5b2FuYng5MUphOVF5OVNuc0JBZ1VWNkU1dF9tR1hCZS13WkFXTVJRc3NfQQ?oc=5"
     }
   ],
   "sentimentSummary": {
-    "negative": 2,
-    "mixed": 19,
-    "positive": 2
+    "negative": 3,
+    "mixed": 15,
+    "positive": 3
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 19,
-      "trend": "flat",
-      "delta": 0
+      "count": 17,
+      "trend": "down",
+      "delta": -2
     },
     {
-      "label": "vs. Lime",
-      "count": 3,
-      "trend": "flat",
-      "delta": 0
+      "label": "Trust",
+      "count": 1,
+      "trend": "up",
+      "delta": 1
+    },
+    {
+      "label": "Parking data",
+      "count": 1,
+      "trend": "up",
+      "delta": 1
     },
     {
       "label": "Billing",
@@ -307,10 +288,10 @@
       "delta": 0
     },
     {
-      "label": "vs. Bolt",
+      "label": "vs. Lime",
       "count": 1,
       "trend": "down",
-      "delta": -1
+      "delta": -2
     }
   ],
   "sources": [
@@ -324,7 +305,7 @@
     },
     {
       "label": "Google Play",
-      "count": 14
+      "count": 15
     },
     {
       "label": "Reddit",
@@ -332,7 +313,7 @@
     },
     {
       "label": "News",
-      "count": 8
+      "count": 5
     },
     {
       "label": "X",
