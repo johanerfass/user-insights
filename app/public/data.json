@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-27T12:53:56.175Z",
-  "checkedLabel": "27 Dec 2026",
+  "generatedAt": "2026-12-28T15:58:17.660Z",
+  "checkedLabel": "28 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
     {
-      "id": "news-1m20y6z",
+      "id": "news-1pzewic",
       "source": "News",
-      "market": "www.velodisco.com",
+      "market": "Ludwigsburger Kreiszeitung",
       "date": "Recent",
       "sentiment": "Mixed",
-      "quote": "“Voi in the UK: nearly 33 million miles in 2026, more than double 2025 - www.velodisco.com”",
+      "quote": "“E-Scooter in Ludwigsburg: Das verspricht sich die Stadt von den neuen Anbietern Lime und Voi - Ludwigsburger Kreiszeitung”",
       "themes": [
-        "General feedback"
+        "vs. Lime"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94SHV1RVBKU1U3QXNSQUExRlhSSkRzb2k3cXhLRzJHX0dQNzY4UFo2UFQxWUZiR3JJNzNvSXlKZGFLaE9FaWplTHBDMnlYd0ZCbmdaWV9ocklJVloxa0lkMnU5X0t0c1hGRlE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPemxWSGx5U2VidndIb3dvai1OMFd3VGpwUWhONHlhZzZfb3RJa01yRDIxY3BzQ3dseFN2VXZfeEw2UXpRblVTMHpRdllpTjhVdnZPcER3TW8zUC1QcTBpcnd6OV9nQTg1Q054dEktRXlZTEtoRXVxRkl2WEIwdzRsSE4wSDRvMnV5RHU5cThwNTRDUkNYWXNKajlJaGtEd19VTzZ4T0FJV2Q1eDZyLW5VbzMzY0FfRVZkOTNQR3NraXBFV3VNTDN2Qm1xZXpWa082RnB1V3lKUjhud3dQSTlVeTJVaWJHNFRBYmRwZjNUYnotOE0xemc?oc=5"
     },
     {
       "id": "googleplay-276d9dc2-6232-4ef0-8a29-b421edf57d60",
@@ -243,55 +243,43 @@
         "vs. Lime"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=0a0ef120-a44b-4fb9-ac53-3c93959d46c1"
-    },
-    {
-      "id": "googleplay-9adb1d42-6daf-4a34-b56f-cfa70eea46fb",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "28 Nov 2026",
-      "sentiment": "Mixed",
-      "quote": "“It's a useless app — right when you need it, it says it's outside service hours. Does that make any sense?”",
-      "themes": [
-        "General feedback"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=9adb1d42-6daf-4a34-b56f-cfa70eea46fb"
     }
   ],
   "sentimentSummary": {
     "negative": 3,
-    "mixed": 15,
+    "mixed": 14,
     "positive": 3
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 17,
+      "count": 15,
       "trend": "down",
       "delta": -2
     },
     {
-      "label": "Trust",
-      "count": 1,
+      "label": "vs. Lime",
+      "count": 2,
       "trend": "up",
       "delta": 1
     },
     {
+      "label": "Trust",
+      "count": 1,
+      "trend": "flat",
+      "delta": 0
+    },
+    {
       "label": "Parking data",
       "count": 1,
-      "trend": "up",
-      "delta": 1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "Billing",
       "count": 1,
       "trend": "flat",
       "delta": 0
-    },
-    {
-      "label": "vs. Lime",
-      "count": 1,
-      "trend": "down",
-      "delta": -2
     }
   ],
   "sources": [
@@ -305,7 +293,7 @@
     },
     {
       "label": "Google Play",
-      "count": 15
+      "count": 14
     },
     {
       "label": "Reddit",
