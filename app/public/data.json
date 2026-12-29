@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-28T15:58:17.660Z",
-  "checkedLabel": "28 Dec 2026",
+  "generatedAt": "2026-12-29T14:46:30.165Z",
+  "checkedLabel": "29 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
+    {
+      "id": "news-e8qohy",
+      "source": "News",
+      "market": "Press and Journal",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Exclusive: Council and Voi yet to settle free staff ebike deal in Aberdeen more than a year after secrecy row - Press and Journal”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONG5QT1FHZ29IYTR5MzRUQmhBZEwzVVU4RUFrZzhtZUNMa0xkXzVRMmRrdGNCRkQzYXNiZHl5Ym5zeXotb2tZaW92MnhBcmZiVFE4T1NxNEFQc3pralRmcDY2Uk5uNmNJYVNCakJFN0dkTGw2TEJRbENveFNTajNDMGVKenlxVURLU1Q5amhjTG9LU0d4V0NHU1ZRZkZhRnY5dXAwa1NR?oc=5"
+    },
     {
       "id": "news-1pzewic",
       "source": "News",
@@ -17,10 +29,34 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPemxWSGx5U2VidndIb3dvai1OMFd3VGpwUWhONHlhZzZfb3RJa01yRDIxY3BzQ3dseFN2VXZfeEw2UXpRblVTMHpRdllpTjhVdnZPcER3TW8zUC1QcTBpcnd6OV9nQTg1Q054dEktRXlZTEtoRXVxRkl2WEIwdzRsSE4wSDRvMnV5RHU5cThwNTRDUkNYWXNKajlJaGtEd19VTzZ4T0FJV2Q1eDZyLW5VbzMzY0FfRVZkOTNQR3NraXBFV3VNTDN2Qm1xZXpWa082RnB1V3lKUjhud3dQSTlVeTJVaWJHNFRBYmRwZjNUYnotOE0xemc?oc=5"
     },
     {
-      "id": "googleplay-276d9dc2-6232-4ef0-8a29-b421edf57d60",
+      "id": "googleplay-a275b36e-93a0-4178-8ea7-2b4103c15186",
       "source": "Google Play",
       "market": "GB",
       "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“not enough bikes in Aberdeen city at night”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=a275b36e-93a0-4178-8ea7-2b4103c15186"
+    },
+    {
+      "id": "news-1m20y6z",
+      "source": "News",
+      "market": "www.velodisco.com",
+      "date": "26 Dec 2026",
+      "sentiment": "Mixed",
+      "quote": "“Voi in the UK: nearly 33 million miles in 2026, more than double 2025 - www.velodisco.com”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94SHV1RVBKU1U3QXNSQUExRlhSSkRzb2k3cXhLRzJHX0dQNzY4UFo2UFQxWUZiR3JJNzNvSXlKZGFLaE9FaWplTHBDMnlYd0ZCbmdaWV9ocklJVloxa0lkMnU5X0t0c1hGRlE?oc=5"
+    },
+    {
+      "id": "googleplay-276d9dc2-6232-4ef0-8a29-b421edf57d60",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "26 Dec 2026",
       "sentiment": "Negative",
       "quote": "“useless bike need to go miles away from home to park the bike and says oh take it back from wherw you pick it waste of time and money and at the same time i could reach home properly imagine on night shift where no bus there and this cycle app scams your money time sleep energy. 💀🫥”",
       "themes": [
@@ -32,7 +68,7 @@
       "id": "googleplay-6e312a60-717f-4f58-b450-e7373d0b299f",
       "source": "Google Play",
       "market": "GB",
-      "date": "Recent",
+      "date": "25 Dec 2026",
       "sentiment": "Positive",
       "quote": "“Limited and unfriendly. Hard to find authorised parking spots and can't add credit mid ride.”",
       "themes": [
@@ -185,6 +221,18 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2VoWlYzYmJUeExpb2VlYnRwc2syRnA0S0NpTXNCVlhaXzZzalZJWnFPQzlWbFRFWFljdUtTMUVuM3B1QlJpLTBfQlBLZ0ljb2dja0FxUE5nOVU2QWN1bnpJdG15bG9kWURoWUpPdFM1VUNLNjZCLTl0Z201YkNxNWFOcWloWUhGWWYyYWRjeVJWRGQzTEoxWTF6ZENJbXFoQmZ6ak02X01jYW1DM212UmFuY3NOMFNBTExUQURnbmxtRVVvTHU0TG5tUUdvdw?oc=5"
     },
     {
+      "id": "news-a2gvgd",
+      "source": "News",
+      "market": "NewsBreak: Local News & Alerts",
+      "date": "8 Dec 2026",
+      "sentiment": "Mixed",
+      "quote": "“South London council hits Lime, Forest and Voi with £500k bill over dumped e-bikes - NewsBreak: Local News & Alerts”",
+      "themes": [
+        "vs. Lime"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSXdqRzNFek9TQjVrZzNtR2pyU2RCcElRd2xOYWE5TUYzRnBlNm9iUWI4b3ZnaWN0czMydkpITDZXOWI3MmNlWkFvR2lzaXJFb0w2ZldYckZhZGVwejlEanMtLUZZVGk1bTg2d2s0b1RIeWkwSnp0SnlLLVFzTmNFbWVzby14dWRMczhiWU1HRDBxbVk1TEFSY1hQc0J4UEJCN2VKR2diWGpDck5rX2pRSkFsWVAwRjM5VDVKRmhiOWd5N1Q1bWwzczdCdDVadkR6OE03QTctOUU?oc=5"
+    },
+    {
       "id": "news-1ik4hdo",
       "source": "News",
       "market": "Zag Daily",
@@ -247,19 +295,19 @@
   ],
   "sentimentSummary": {
     "negative": 3,
-    "mixed": 14,
+    "mixed": 18,
     "positive": 3
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 15,
-      "trend": "down",
-      "delta": -2
+      "count": 18,
+      "trend": "up",
+      "delta": 3
     },
     {
       "label": "vs. Lime",
-      "count": 2,
+      "count": 3,
       "trend": "up",
       "delta": 1
     },
@@ -293,7 +341,7 @@
     },
     {
       "label": "Google Play",
-      "count": 14
+      "count": 15
     },
     {
       "label": "Reddit",
@@ -301,7 +349,7 @@
     },
     {
       "label": "News",
-      "count": 5
+      "count": 8
     },
     {
       "label": "X",
