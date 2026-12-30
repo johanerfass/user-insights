@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T14:46:30.165Z",
-  "checkedLabel": "29 Dec 2026",
+  "generatedAt": "2026-12-30T13:54:30.840Z",
+  "checkedLabel": "30 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
@@ -221,18 +221,6 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2VoWlYzYmJUeExpb2VlYnRwc2syRnA0S0NpTXNCVlhaXzZzalZJWnFPQzlWbFRFWFljdUtTMUVuM3B1QlJpLTBfQlBLZ0ljb2dja0FxUE5nOVU2QWN1bnpJdG15bG9kWURoWUpPdFM1VUNLNjZCLTl0Z201YkNxNWFOcWloWUhGWWYyYWRjeVJWRGQzTEoxWTF6ZENJbXFoQmZ6ak02X01jYW1DM212UmFuY3NOMFNBTExUQURnbmxtRVVvTHU0TG5tUUdvdw?oc=5"
     },
     {
-      "id": "news-a2gvgd",
-      "source": "News",
-      "market": "NewsBreak: Local News & Alerts",
-      "date": "8 Dec 2026",
-      "sentiment": "Mixed",
-      "quote": "“South London council hits Lime, Forest and Voi with £500k bill over dumped e-bikes - NewsBreak: Local News & Alerts”",
-      "themes": [
-        "vs. Lime"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSXdqRzNFek9TQjVrZzNtR2pyU2RCcElRd2xOYWE5TUYzRnBlNm9iUWI4b3ZnaWN0czMydkpITDZXOWI3MmNlWkFvR2lzaXJFb0w2ZldYckZhZGVwejlEanMtLUZZVGk1bTg2d2s0b1RIeWkwSnp0SnlLLVFzTmNFbWVzby14dWRMczhiWU1HRDBxbVk1TEFSY1hQc0J4UEJCN2VKR2diWGpDck5rX2pRSkFsWVAwRjM5VDVKRmhiOWd5N1Q1bWwzczdCdDVadkR6OE03QTctOUU?oc=5"
-    },
-    {
       "id": "news-1ik4hdo",
       "source": "News",
       "market": "Zag Daily",
@@ -243,6 +231,18 @@
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1JNMm9IZXhXOEdJRVl3YXAyenlLcG1iNFMtUURUUnhoTlJTZmw4Zjl1RmN3Y2Z2MjdIRkZSXzdpNkE1RFRhXzhVQnQxTXpPNlN0VnF3ejlPdHpsdDNwM3l1WVVYZENIMUFwRVBuamlWYUFubklKcDNFUjlFODNJeVphZW9ncnp2dDNHYWg4WFVfRkVMMFMweXZnRWV1Vlc5R05IVjVxR0k?oc=5"
+    },
+    {
+      "id": "news-qr7lel",
+      "source": "News",
+      "market": "AOL.ca",
+      "date": "8 Dec 2026",
+      "sentiment": "Mixed",
+      "quote": "“South London council hits Lime, Forest and Voi with £500k bill over dumped e-bikes - AOL.ca”",
+      "themes": [
+        "vs. Lime"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wbWxhTjVJeElYMldZVVdPZEItbElnTU1iRWJDYWI1SU5zYUtjSkwydWlPMUxxSEVRT0FGMGxrN0F5WEJ2cnJJTk1BRnNlZGF2SVNxd2JNNmt6M01VUG1zUmhDeHZuakRZOTZsaTA4TEZlbnJ2RGh5ZDVOUnpkdw?oc=5"
     },
     {
       "id": "googleplay-4ecc946a-a286-413a-a888-7adda85d069c",
@@ -302,14 +302,14 @@
     {
       "label": "General feedback",
       "count": 18,
-      "trend": "up",
-      "delta": 3
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "vs. Lime",
       "count": 3,
-      "trend": "up",
-      "delta": 1
+      "trend": "flat",
+      "delta": 0
     },
     {
       "label": "Trust",
