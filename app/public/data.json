@@ -1,9 +1,33 @@
 {
-  "generatedAt": "2026-12-30T13:54:30.840Z",
-  "checkedLabel": "30 Dec 2026",
+  "generatedAt": "2026-12-31T14:08:15.680Z",
+  "checkedLabel": "31 Dec 2026",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
+    {
+      "id": "news-12cpl4h",
+      "source": "News",
+      "market": "Road.cc",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Voi rolls out e-bikes with number plates in Cambridge, Kettering and Peterborough - Road.cc”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWTRhM0E2Vm5CNUdMVzhwa21jb3luVFVOZHpzNW9UdnRPRFRhZURET3k5Y1Z2eXpCTzRxaWV6WjU4SVdad2ZvYVEyREpyUUw1UkVOTUt6MU1lSGE2eTNoNWEzZDc3azZrTFM5TktWam9UcE5wNnZVWjBNdlVBNzJkSUk4RjZGQnN5d0dTQllWWHZtV1RBQm14aUcwdVNIVE1LLWtUV29UVHl2dXc1eTdwdTIwQnczQ2pWcEVESkxKeFg2QQ?oc=5"
+    },
+    {
+      "id": "googleplay-2299c19f-fd8f-41ee-97ed-a531090be9af",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "Recent",
+      "sentiment": "Positive",
+      "quote": "“Great app, but doesn't accept my American credit cards”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=2299c19f-fd8f-41ee-97ed-a531090be9af"
+    },
     {
       "id": "news-e8qohy",
       "source": "News",
@@ -20,7 +44,7 @@
       "id": "news-1pzewic",
       "source": "News",
       "market": "Ludwigsburger Kreiszeitung",
-      "date": "Recent",
+      "date": "28 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“E-Scooter in Ludwigsburg: Das verspricht sich die Stadt von den neuen Anbietern Lime und Voi - Ludwigsburger Kreiszeitung”",
       "themes": [
@@ -32,7 +56,7 @@
       "id": "googleplay-a275b36e-93a0-4178-8ea7-2b4103c15186",
       "source": "Google Play",
       "market": "GB",
-      "date": "Recent",
+      "date": "28 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“not enough bikes in Aberdeen city at night”",
       "themes": [
@@ -159,6 +183,18 @@
         "General feedback"
       ],
       "url": "https://bizzfed.de/users/pedelec_news/posts/1884545352353086325"
+    },
+    {
+      "id": "news-1g13wh6",
+      "source": "News",
+      "market": "Pedelecs und E-Bikes",
+      "date": "14 Dec 2026",
+      "sentiment": "Mixed",
+      "quote": "“nextbike bleibt führender Bike-Sharing-Anbieter – Voi erstmals Spitze bei E-Scootern - Pedelecs und E-Bikes”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUGpuZmZndG1CWlI3OW1WcXJ2VnlUUkY3QUtncGxVQjFUdnd6bEJzTGdpY1d6WExld1d5ZzBhOHRDZEhNYndwRmtJSzh1Y051ODdxS2x6WWRBbV9jV1NEdEhnb2tnLURYQTJYVXluQWVpUXM0dm9RQnlSWnhPSmRIVHI2dy1TU212SHZfSWc0cEtwdzBnMkMyNEg3MldrWVZVT1V2Yi04Q0FSdzM3MXU2Q3FnU3dfQWxtU1psc3F5ekNYQWNLanl5cnUtVQ?oc=5"
     },
     {
       "id": "googleplay-ccd40dbe-719f-46bc-9035-2c9ecf1e890b",
@@ -295,15 +331,15 @@
   ],
   "sentimentSummary": {
     "negative": 3,
-    "mixed": 18,
-    "positive": 3
+    "mixed": 20,
+    "positive": 4
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 18,
-      "trend": "flat",
-      "delta": 0
+      "count": 21,
+      "trend": "up",
+      "delta": 3
     },
     {
       "label": "vs. Lime",
@@ -341,7 +377,7 @@
     },
     {
       "label": "Google Play",
-      "count": 15
+      "count": 16
     },
     {
       "label": "Reddit",
@@ -349,7 +385,7 @@
     },
     {
       "label": "News",
-      "count": 8
+      "count": 10
     },
     {
       "label": "X",
