@@ -1,9 +1,34 @@
 {
-  "generatedAt": "2026-12-31T14:08:15.680Z",
-  "checkedLabel": "31 Dec 2026",
+  "generatedAt": "2027-01-01T14:44:47.536Z",
+  "checkedLabel": "1 Jan 2027",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
+    {
+      "id": "news-ccnog2",
+      "source": "News",
+      "market": "Road.cc",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Free rides and helmet for anyone attending Voi’s e-scooter safe riding lessons in Southampton - Road.cc”",
+      "themes": [
+        "Safety",
+        "First ride"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEF0dmx5aHl2VXN2MWUwYmpjaE5zcmhmYmNrazRKeTBVazItdkpyaVFPbmFEYVU2VFRVNWd3OUlIeno2MlZDa0pkdTlMcXZzVnRTNkxiLVRNMnNNN0NKeExBUU5rek1DR2g3RHdoTVpmTEI2QjlRdHViUlhBUmJHNHZhMUUwaS1oeW9ETkRtZ1FmME84RmtSeXNXMDhKSVl5YTVHUkU5WmN1TzVZNmxUR2ZZei1oamJIeUpv?oc=5"
+    },
+    {
+      "id": "news-13x4882",
+      "source": "News",
+      "market": "Road.cc",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Thieves have been nicking batteries from Voi e-scooters in the West Midlands - Road.cc”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaDNIeVA0YnlLaGRYVWhuTUpIOXpaZkVfdE9EVEl2RVJkTDYzb05WaG4zWE9tVUJ4UjUwdGVNOVVCR3pHb3dFREl3RlZSeTNlcFZPSENaY2RuTTBnLXpzUDZkVmgzUk9QQlg4amZ0aWhEZ3pkejR3bHM2UllJNHo1ZldXMHcyLUg4LTRGRVBySHNRemdUWHJ0d2owcTJBcm5ndU9VZzMteWxLWnUtVnVTS3BxUk5iX0ZaTERmcg?oc=5"
+    },
     {
       "id": "news-12cpl4h",
       "source": "News",
@@ -32,25 +57,13 @@
       "id": "news-e8qohy",
       "source": "News",
       "market": "Press and Journal",
-      "date": "Recent",
+      "date": "28 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“Exclusive: Council and Voi yet to settle free staff ebike deal in Aberdeen more than a year after secrecy row - Press and Journal”",
       "themes": [
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONG5QT1FHZ29IYTR5MzRUQmhBZEwzVVU4RUFrZzhtZUNMa0xkXzVRMmRrdGNCRkQzYXNiZHl5Ym5zeXotb2tZaW92MnhBcmZiVFE4T1NxNEFQc3pralRmcDY2Uk5uNmNJYVNCakJFN0dkTGw2TEJRbENveFNTajNDMGVKenlxVURLU1Q5amhjTG9LU0d4V0NHU1ZRZkZhRnY5dXAwa1NR?oc=5"
-    },
-    {
-      "id": "news-1pzewic",
-      "source": "News",
-      "market": "Ludwigsburger Kreiszeitung",
-      "date": "28 Dec 2026",
-      "sentiment": "Mixed",
-      "quote": "“E-Scooter in Ludwigsburg: Das verspricht sich die Stadt von den neuen Anbietern Lime und Voi - Ludwigsburger Kreiszeitung”",
-      "themes": [
-        "vs. Lime"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPemxWSGx5U2VidndIb3dvai1OMFd3VGpwUWhONHlhZzZfb3RJa01yRDIxY3BzQ3dseFN2VXZfeEw2UXpRblVTMHpRdllpTjhVdnZPcER3TW8zUC1QcTBpcnd6OV9nQTg1Q054dEktRXlZTEtoRXVxRkl2WEIwdzRsSE4wSDRvMnV5RHU5cThwNTRDUkNYWXNKajlJaGtEd19VTzZ4T0FJV2Q1eDZyLW5VbzMzY0FfRVZkOTNQR3NraXBFV3VNTDN2Qm1xZXpWa082RnB1V3lKUjhud3dQSTlVeTJVaWJHNFRBYmRwZjNUYnotOE0xemc?oc=5"
     },
     {
       "id": "googleplay-a275b36e-93a0-4178-8ea7-2b4103c15186",
@@ -257,6 +270,18 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2VoWlYzYmJUeExpb2VlYnRwc2syRnA0S0NpTXNCVlhaXzZzalZJWnFPQzlWbFRFWFljdUtTMUVuM3B1QlJpLTBfQlBLZ0ljb2dja0FxUE5nOVU2QWN1bnpJdG15bG9kWURoWUpPdFM1VUNLNjZCLTl0Z201YkNxNWFOcWloWUhGWWYyYWRjeVJWRGQzTEoxWTF6ZENJbXFoQmZ6ak02X01jYW1DM212UmFuY3NOMFNBTExUQURnbmxtRVVvTHU0TG5tUUdvdw?oc=5"
     },
     {
+      "id": "news-ygi4u8",
+      "source": "News",
+      "market": "vision-mobility.de",
+      "date": "9 Dec 2026",
+      "sentiment": "Mixed",
+      "quote": "“Voi statistics on e-scooters & e-bikes: Berlin has the most rides, Frankfurt leads per capita. - vision-mobility.de”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlI1NTNGY19IV0FqUS1sOGVobml2Y01uMDZGdDVkcjd4aGdRUUdaRHhFWXpvQVdMM0h5ak9SbGhLcEEyOG43c0lxUUJaLVJLYncwdTV6TWVMZ0RHVTN3cjdoSmxwWlZhQmFrOEQ1QVFBdC1PazNxSl81RHE1TllBdU1xLXFzS2tqSFNYWjZJS3hDNE5LaXpobHNVa0ZCa3RHcy15dWVlX2pGNDZNMDdrUkp3QUk4TVZTS2cySzZKbHlqZTIxWnJuTVVyUHd0SlQwVlE?oc=5"
+    },
+    {
       "id": "news-1ik4hdo",
       "source": "News",
       "market": "Zag Daily",
@@ -267,18 +292,6 @@
         "General feedback"
       ],
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1JNMm9IZXhXOEdJRVl3YXAyenlLcG1iNFMtUURUUnhoTlJTZmw4Zjl1RmN3Y2Z2MjdIRkZSXzdpNkE1RFRhXzhVQnQxTXpPNlN0VnF3ejlPdHpsdDNwM3l1WVVYZENIMUFwRVBuamlWYUFubklKcDNFUjlFODNJeVphZW9ncnp2dDNHYWg4WFVfRkVMMFMweXZnRWV1Vlc5R05IVjVxR0k?oc=5"
-    },
-    {
-      "id": "news-qr7lel",
-      "source": "News",
-      "market": "AOL.ca",
-      "date": "8 Dec 2026",
-      "sentiment": "Mixed",
-      "quote": "“South London council hits Lime, Forest and Voi with £500k bill over dumped e-bikes - AOL.ca”",
-      "themes": [
-        "vs. Lime"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wbWxhTjVJeElYMldZVVdPZEItbElnTU1iRWJDYWI1SU5zYUtjSkwydWlPMUxxSEVRT0FGMGxrN0F5WEJ2cnJJTk1BRnNlZGF2SVNxd2JNNmt6M01VUG1zUmhDeHZuakRZOTZsaTA4TEZlbnJ2RGh5ZDVOUnpkdw?oc=5"
     },
     {
       "id": "googleplay-4ecc946a-a286-413a-a888-7adda85d069c",
@@ -331,21 +344,27 @@
   ],
   "sentimentSummary": {
     "negative": 3,
-    "mixed": 20,
+    "mixed": 21,
     "positive": 4
   },
   "themes": [
     {
       "label": "General feedback",
-      "count": 21,
+      "count": 23,
       "trend": "up",
-      "delta": 3
+      "delta": 2
     },
     {
-      "label": "vs. Lime",
-      "count": 3,
-      "trend": "flat",
-      "delta": 0
+      "label": "Safety",
+      "count": 1,
+      "trend": "up",
+      "delta": 1
+    },
+    {
+      "label": "First ride",
+      "count": 1,
+      "trend": "up",
+      "delta": 1
     },
     {
       "label": "Trust",
@@ -385,7 +404,7 @@
     },
     {
       "label": "News",
-      "count": 10
+      "count": 11
     },
     {
       "label": "X",
