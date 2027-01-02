@@ -1,9 +1,33 @@
 {
-  "generatedAt": "2027-01-01T14:44:47.536Z",
-  "checkedLabel": "1 Jan 2027",
+  "generatedAt": "2027-01-02T13:18:26.549Z",
+  "checkedLabel": "2 Jan 2027",
   "windowLabel": "Last month",
   "rotateSeconds": 12,
   "posts": [
+    {
+      "id": "news-16kzoaq",
+      "source": "News",
+      "market": "www.velodisco.com",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“Bicloo: Voi becomes the only bike-share service in Nantes - www.velodisco.com”",
+      "themes": [
+        "General feedback"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16Sll3ajItYjFGVS1XN1ZrQ08xQW5KSUhidEpYOWpJSU1iR25GVzNiay1QR1ZUMVFpRjJ3SU01cjdxcWcxNERrYXg0X3ByTlpiczRuMkZtbWVqSk9hR3NGaE1Tdy1LYlBiT19pNmYxT2d2VEJBbmc?oc=5"
+    },
+    {
+      "id": "googleplay-b4952a45-e277-446f-933d-ee941bae3fc5",
+      "source": "Google Play",
+      "market": "GB",
+      "date": "Recent",
+      "sentiment": "Mixed",
+      "quote": "“unusable, tried using a bike today, stopped working completely for no reason, didn't give me an explanation. the electric power just didn't work and it was limiting me to 0 mph for the entire ride despite having beer full battery”",
+      "themes": [
+        "Broken vehicles"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=b4952a45-e277-446f-933d-ee941bae3fc5"
+    },
     {
       "id": "news-ccnog2",
       "source": "News",
@@ -33,7 +57,7 @@
       "id": "news-12cpl4h",
       "source": "News",
       "market": "Road.cc",
-      "date": "Recent",
+      "date": "30 Dec 2026",
       "sentiment": "Mixed",
       "quote": "“Voi rolls out e-bikes with number plates in Cambridge, Kettering and Peterborough - Road.cc”",
       "themes": [
@@ -45,7 +69,7 @@
       "id": "googleplay-2299c19f-fd8f-41ee-97ed-a531090be9af",
       "source": "Google Play",
       "market": "GB",
-      "date": "Recent",
+      "date": "30 Dec 2026",
       "sentiment": "Positive",
       "quote": "“Great app, but doesn't accept my American credit cards”",
       "themes": [
@@ -54,16 +78,16 @@
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=2299c19f-fd8f-41ee-97ed-a531090be9af"
     },
     {
-      "id": "news-e8qohy",
+      "id": "news-1pzewic",
       "source": "News",
-      "market": "Press and Journal",
+      "market": "Ludwigsburger Kreiszeitung",
       "date": "28 Dec 2026",
       "sentiment": "Mixed",
-      "quote": "“Exclusive: Council and Voi yet to settle free staff ebike deal in Aberdeen more than a year after secrecy row - Press and Journal”",
+      "quote": "“E-Scooter in Ludwigsburg: Das verspricht sich die Stadt von den neuen Anbietern Lime und Voi - Ludwigsburger Kreiszeitung”",
       "themes": [
-        "General feedback"
+        "vs. Lime"
       ],
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONG5QT1FHZ29IYTR5MzRUQmhBZEwzVVU4RUFrZzhtZUNMa0xkXzVRMmRrdGNCRkQzYXNiZHl5Ym5zeXotb2tZaW92MnhBcmZiVFE4T1NxNEFQc3pralRmcDY2Uk5uNmNJYVNCakJFN0dkTGw2TEJRbENveFNTajNDMGVKenlxVURLU1Q5amhjTG9LU0d4V0NHU1ZRZkZhRnY5dXAwa1NR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPemxWSGx5U2VidndIb3dvai1OMFd3VGpwUWhONHlhZzZfb3RJa01yRDIxY3BzQ3dseFN2VXZfeEw2UXpRblVTMHpRdllpTjhVdnZPcER3TW8zUC1QcTBpcnd6OV9nQTg1Q054dEktRXlZTEtoRXVxRkl2WEIwdzRsSE4wSDRvMnV5RHU5cThwNTRDUkNYWXNKajlJaGtEd19VTzZ4T0FJV2Q1eDZyLW5VbzMzY0FfRVZkOTNQR3NraXBFV3VNTDN2Qm1xZXpWa082RnB1V3lKUjhud3dQSTlVeTJVaWJHNFRBYmRwZjNUYnotOE0xemc?oc=5"
     },
     {
       "id": "googleplay-a275b36e-93a0-4178-8ea7-2b4103c15186",
@@ -328,58 +352,46 @@
         "General feedback"
       ],
       "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=087f324e-43cc-4a75-a3b9-1a9b07e615e3"
-    },
-    {
-      "id": "googleplay-0a0ef120-a44b-4fb9-ac53-3c93959d46c1",
-      "source": "Google Play",
-      "market": "GB",
-      "date": "3 Dec 2026",
-      "sentiment": "Negative",
-      "quote": "“terrible app no parking in half of London lime is far better”",
-      "themes": [
-        "vs. Lime"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=io.voiapp.voi&reviewId=0a0ef120-a44b-4fb9-ac53-3c93959d46c1"
     }
   ],
   "sentimentSummary": {
-    "negative": 3,
-    "mixed": 21,
+    "negative": 2,
+    "mixed": 23,
     "positive": 4
   },
   "themes": [
     {
       "label": "General feedback",
       "count": 23,
-      "trend": "up",
-      "delta": 2
+      "trend": "flat",
+      "delta": 0
     },
     {
-      "label": "Safety",
+      "label": "Broken vehicles",
       "count": 1,
       "trend": "up",
       "delta": 1
     },
     {
+      "label": "Safety",
+      "count": 1,
+      "trend": "flat",
+      "delta": 0
+    },
+    {
       "label": "First ride",
+      "count": 1,
+      "trend": "flat",
+      "delta": 0
+    },
+    {
+      "label": "vs. Lime",
       "count": 1,
       "trend": "up",
       "delta": 1
     },
     {
       "label": "Trust",
-      "count": 1,
-      "trend": "flat",
-      "delta": 0
-    },
-    {
-      "label": "Parking data",
-      "count": 1,
-      "trend": "flat",
-      "delta": 0
-    },
-    {
-      "label": "Billing",
       "count": 1,
       "trend": "flat",
       "delta": 0
@@ -404,7 +416,7 @@
     },
     {
       "label": "News",
-      "count": 11
+      "count": 12
     },
     {
       "label": "X",
